@@ -1,4 +1,4 @@
-Teammates: Emma-Adelle Stratton and Markos Theocharis-Kremmydas
+Teammates: Adelle Stratton and Markos Theocharis-Kremmydas
 
 To run this project, install:
 pip install -r requirements.txt
