@@ -100,7 +100,7 @@ It should identify information including, but not limited to:
 | Temporal direction | Whether the query concerns an event before, during, or after the reference point. |
 | Hop count | The number of chronological steps required, where applicable. |
 
-The parser's output will be a structured representation of the original question, **not a natural-language answer**.
+The parser's output will be a structured representation of the original question, not a natural-language answer.
 
 ### 3.3. Structured Temporal Query
 
@@ -154,13 +154,13 @@ The initial implementation will use Python-based data structures or a lightweigh
 
 The retrieved information is passed to an answer-generation component, which produces the final response to the original question.
 
-The initial implementation will prioritize deterministic, template-based generation to ensure that answers accurately reflect the retrieved information.
+The initial implementation will prioritize template-based generation to ensure that answers accurately reflect the retrieved information.
 
-The generated answer will then be evaluated against the corresponding ground truth provided by the TRACE benchmark.
+The generated answer will then be evaluated against the ground truth provided by the TRACE benchmark.
 
 ## 4. Team Roles and Draft Timeline
 
-The project workload can be divided into two roughly equal components:
+The project workload can be divided into two equal components:
 
 1. **Temporal Parser Development:** Training the deep neural network responsible for extracting temporal information.
 2. **Agentic Framework Development:** Creating the event timeline and the framework through which the agent interacts with the parser and timeline as tools.
@@ -182,7 +182,7 @@ Following the initial development of the temporal parser, the workload will be d
 | Event Timeline | Developing the chronological event database that the model will query when historical information is required. |
 | Agent Harness | Developing the framework through which the agent interacts with the temporal parser and retrieval tools. |
 
-The two components will subsequently be integrated to produce the complete system.
+The two components will be integrated to produce the complete system.
 
 **Target completion:** Before or during the Christmas vacation.
 
