@@ -221,3 +221,23 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+
+### SPECIFIC FOR OUR PROJECT
+#virtual environment.. never commit it
+.venv/
+#trained checkpoints are hundreds of megabytes
+models/*
+#original TRACE files... could be large
+data/raw/*
+!data/raw/.gitkeep
+#model weight files
+*.pt, *.bin, *.safetensors, *.ckpt
+#training log folders
+runs/, wandb/, lightning_logs/
+#jupyter autosave junk
+.ipynb_checkpoints/
+#macOS junk
+.DS_Store
+#anything holding passwords/API keys
+.env
