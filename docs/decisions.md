@@ -41,3 +41,26 @@ next AFTER anchor           temporal reasoning, forward hop             t1, t2
 previous BEFORE anchor      backward hop                                t2
 
 a lot of the data is soft, though. need to find out what soft vs hard really means. i will do that tomorrow.
+
+- Adelle; 12/2/2026
+ran checks throughout data, finished my first .ipynb file.
+
+Total instances: 5025. Matches the paper's count for this variant, so I have the right file.
+method: pre_modify, 5025. Every row says pre_modify, because I loaded the pre-edit file. Nothing is wrong. The post-edit file says modify.
+Soft 4,663, Hard 362. Only 7.2% of cases are Hard.
+264 unique subjects, 47 unique relations. Many different actors but a small, fixed set of relation types.
+Most common relation share: 0.2068. About 20.7% of all instances use a single relation (1,039 rows). This also matches what the paper reports, which is a second confirmation that my file is the right one.
+
+Small relation count (47) means our parser's most importance choice is picking 1 of 47 labels.
+
+
+reliability -> 47 distinct templates
+generality -> 139 distinct templates
+temporal_reasoning -> 47 distinct templates
+history_locality -> 47 distinct templates
+future_locality -> 47 distinct templates
+temporal_hop_backward -> 47 distinct templates
+temporal_hop_forward -> 47 distinct templates
+
+
+Prompts are templated! So we need to create stress tests... 30-50 questions in our own words.
