@@ -2,6 +2,29 @@ A log for each time we choose something regarding the project. To log, do the fo
 
 - NAME, DATE, WHAT WAS CHOSEN, WHY IT WAS CHOSEN
 
+**GENERAL IMPORTANT DECISIONS MADE**
+Variant and scope: Llama-3.2-3B, Modify only (GPT and Insert: out of scope for now for timesake)
+Repo Commit Hash: d7049547c335cadc0c15e2d6c9f07dbb328b9687
+License Terms: open/free to use
+
+Current Plan: Build our pipeline first, use agent later (post-Chrismas)
+
+Timeline Source: temporal_chains.json, indexed by (clean_subject, relation) and sorted by time
+Edit Source: tke_test_cases_modify.json, one record per instance
+
+Seven Metrics: reliability, generality, temporal_reasoning, history_locality, future_locality, temporal_hop_backward, temporal_hop_forward
+Three Query Types (metrics map to): fact_at_date, next_after, previous_before
+Hop Count dropped (every hop is one step)
+
+Target Format: flat string with four fields, spaces in relation labels 
+Split Rule: by (subject, relation), 70, 10 and 20 by instance count, seed 42, no training split was provided by TRACE
+Evaluation Plan: end-to-end on test chains; soft and hard reported separately
+
+Findings: median 4 and max 118 instances per chain, one date per prompt, one wording per relation
+Soft versus Hard: Soft means the objects at t1 and t3 are equal, and Hard means they differ (checked on all 5,025 rows). The paper describes Soft cases as sustained runs of identical consecutive objects.
+Scoring: TRACE uses lowercase, punctuation-stripped substring containment. We report that for comparability and strict normalised equality as our headline.
+
+
 - Adelle; 12/1/2026 (American Style for Date)
 Downloaded data from repo. 
 
@@ -64,3 +87,47 @@ temporal_hop_forward -> 47 distinct templates
 
 
 Prompts are templated! So we need to create stress tests... 30-50 questions in our own words.
+
+
+1.  Which TRACE variant are you using (Llama-3.2-3B, GPT-J-6B, or both), and which setups (Modify, Insert, or both)? Why?
+
+Llama-3.2-3B, Modify only for now. Insert can be added later because it has its own files in the same folder.
+
+2.  How many instances, chains, and relations does your chosen variant contain? Do these match the paper?
+
+5,025 instances (matches the paper), 555 chains used out of 633 in the chains file, 47 relations, 264 subjects
+
+3.  For each of the seven metrics, what does the prompt look like and what is the expected answer type (entity, date)?
+
+Five are sentence completions (reliability, generality, temporal reasoning, history, future) and two are 'Question: ... Answer:' prompts (backward and forward hop). Every answer is one entity from a pool of about 53
+
+4.  Which of the seven prompts mention the edited (counterfactual) object, and which do not? 
+
+Only the two hop prompts. The others never state the edit, and temporal reasoning mentions the original object at t1
+
+5.  Which fields can you get from the prompt text alone, and which only from the metadata?
+
+From the prompt: subject, relation wording, one date, and the kind of question. 
+Only from the metadata: the counterfactual object, neighbour objects and the chain
+
+6.  What does a Soft case look like in the data compared with a Hard case, and how many of each exist?
+
+4,663 Soft and 362 Hard. Neither neighbour differs means Soft, exactly one differs means Hard, both differ splits 72 Soft and 28 Hard. Soft means ??? and Hard means ???
+
+
+7.  Do hop prompts ever ask for more than one step?
+
+In every example seen they ask for the previous or next entity, so hop count is a constant. 
+
+8.  How are entity names written? Are there disambiguation tags, underscores, or odd characters?
+
+Clean names with spaces in prompts and clean fields, raw names with underscores in raw fields. No disambiguation tags seen in samples. The build script counts non-ASCII subjects.
+
+9.  How are dates written? Any missing or inconsistent formats?
+
+ISO format, no missing values, exactly one date in each prompt (the build script asserts this)
+
+Soft vs Hard Cases:
+Soft means (t1) equals (t3), and Hard means they differ; also explains the confusing "both neighbors differ" cases. The 72 soft are where both neighbors differ from the original object but equal each other. The 28 hard  are where they differ from the original and from each other.
+
+Unused chains: 78 of 633 chains give no Modify instance. 76 of them have relations absent from Modify (52 relations). The reason is unconfirmed, and it doesn't affect results.
