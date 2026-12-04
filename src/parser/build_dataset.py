@@ -1,4 +1,4 @@
-"""build parser training data from the TRACE llama "modify" benchmark
+"""Build parser training data from the TRACE Llama "Modify" benchmark.
 
 Run from the project root:
     python src/parser/build_dataset.py
@@ -14,7 +14,6 @@ Writes (data/processed/):
     splits.json       chain -> split
     relations.json    the raw relation labels
 """
-
 import json
 import random
 import re
@@ -25,10 +24,10 @@ from target_format import make_target, parse_target
 
 SRC = Path('data/raw/trace_repo/dataset/llama')
 OUT = Path('data/processed')
-SEED = 42 #randomized root
-TRAIN_FRAC, VAL_FRAC = 0.70, 0.10  # the remaining 20% is the test split
+SEED = 42
+TRAIN_FRAC, VAL_FRAC = 0.70, 0.10  #the remaining 20% is the test split
 
-#which kind of timeline lookup each of the seven TRACE metrics needs
+#which kind of timeline lookup each of the seven TRACE metrics needs.
 METRIC_TO_TYPE = {
     'reliability': 'fact_at_date',
     'generality': 'fact_at_date',
@@ -40,7 +39,7 @@ METRIC_TO_TYPE = {
 }
 DATE_RE = re.compile(r'\d{4}-\d{2}-\d{2}')
 
-#load post-edit questions and the edit records, make sure they line up row by row
+
 def load(name):
     with open(SRC / name, encoding='utf-8') as f:
         return json.load(f)
@@ -52,7 +51,6 @@ def write_jsonl(path, rows):
             f.write(json.dumps(row, ensure_ascii=False) + '\n')
 
 
-#for each instance and each of the seven metrics, take prompt as input and build target
 def build_pairs():
     cases = load('tke_test_cases_modify.json')
     post = load('tke_benchmark_modify.json')
@@ -90,7 +88,7 @@ def build_pairs():
                 'relation': inst['relation'],
                 'date': dates[0],
             }
-            assert parse_target(target) == expected, f'row {i} {metric}: round trip failed' #parse_target tests
+            assert parse_target(target) == expected, f'row {i} {metric}: round trip failed'
 
             pairs.append({
                 'pair_id': len(pairs),
@@ -105,25 +103,43 @@ def build_pairs():
     return pairs, instances
 
 
-#randomize chains with seed 42. assign them to train, validation and test until each split holds its share of instances.
 def split_by_chain(instances):
-    """assign whole chains to train/val/test so no chain is shared between splits."""
-    sizes = Counter(inst['chain_id'] for inst in instances)
-    chains = sorted(sizes)
-    random.Random(SEED).shuffle(chains)
+    """Assign whole chains to train/val/test so no chain is shared between splits.
 
-    total = len(instances)
-    counts = {'train': 0, 'val': 0, 'test': 0}
+    Chains are first grouped by whether they contain any Hard instance, and each group is
+    split 70/10/20 separately (by instance count), so Hard cases are spread over all splits.
+    Afterwards, any relation that is missing from train gets one chain moved into train.
+    """
+    size, hard, relation = Counter(), Counter(), {}
+    for inst in instances:
+        c = inst['chain_id']
+        size[c] += 1
+        hard[c] += 1 if inst['case_type'] == 'Hard' else 0
+        relation[c] = inst['relation']
+
+    rng = random.Random(SEED)
     assignment = {}
-    for chain in chains:
-        if counts['train'] < TRAIN_FRAC * total:
-            split = 'train'
-        elif counts['val'] < VAL_FRAC * total:
-            split = 'val'
-        else:
-            split = 'test'
-        assignment[chain] = split
-        counts[split] += sizes[chain]
+    for has_hard in (True, False):
+        chains = sorted(c for c in size if (hard[c] > 0) == has_hard)
+        rng.shuffle(chains)
+        total = sum(size[c] for c in chains)
+        counts = {'train': 0, 'val': 0, 'test': 0}
+        for c in chains:
+            if counts['train'] < TRAIN_FRAC * total:
+                split = 'train'
+            elif counts['val'] < VAL_FRAC * total:
+                split = 'val'
+            else:
+                split = 'test'
+            assignment[c] = split
+            counts[split] += size[c]
+
+    #rvery relation must be seen in training, otherwise the parser cannot learn its label
+    train_relations = {relation[c] for c, s in assignment.items() if s == 'train'}
+    for rel in sorted({relation[c] for c in size} - train_relations):
+        candidates = sorted((c for c in size if relation[c] == rel), key=lambda c: size[c])
+        assignment[candidates[0]] = 'train'
+        print('Moved a chain into train so that relation is covered:', candidates[0])
     return assignment
 
 
@@ -161,14 +177,15 @@ def main():
         print(f'\n[{split}] pairs={len(rows)}  chains={len(chain_sets[split])}')
         print('  query types:', dict(Counter(r['query_type'] for r in rows)))
         print('  case types :', dict(Counter(r['case_type'] for r in rows)))
+        print('  Hard instances:', sum(1 for r in rows if r['case_type'] == 'Hard') // 7)
 
     train_relations = {p['target'].split(' | ')[2] for p in by_split['train']}
     for split in ('val', 'test'):
         unseen = {p['target'].split(' | ')[2] for p in by_split[split]} - train_relations
-        print(f'\nRelations in {split} never seen in train: {len(unseen)}')
+        print(f'\nRelations in {split} never seen in train: {len(unseen)}', sorted(unseen))
 
     non_ascii = {s for s in {i['subject'] for i in instances} if not s.isascii()}
-    print(f'Subjects with non-ASCII characters: {len(non_ascii)}')
+    print(f'Subjects with non-ASCII characters: {len(non_ascii)}', sorted(non_ascii))
 
     print('\nExample pairs:')
     for row in pairs[:3]:

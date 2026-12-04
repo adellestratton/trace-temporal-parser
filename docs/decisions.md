@@ -17,7 +17,10 @@ Three Query Types (metrics map to): fact_at_date, next_after, previous_before
 Hop Count dropped (every hop is one step)
 
 Target Format: flat string with four fields, spaces in relation labels 
-Split Rule: by (subject, relation), 70, 10 and 20 by instance count, seed 42, no training split was provided by TRACE
+Split Rule: by chain (subject, relation), 70/10/20 by instance count, seed 42. TRACE provides no training split.
+    - First run: only 16 Hard instances in test, and one relation each in validation and test unseen in train.
+    - The Fix (before any training): chains are grouped by whether they contain a Hard instance and each group is split 70/10/20; any relation missing from train gets one chain moved into train.
+    - Final split: train 397 chains / 3,525 instances / 24,675 pairs / 250 Hard; validation 52 / 539 / 3,773 / 26; test 106 / 961 / 6,727 / 86. Query types 57.1% / 28.6% / 14.3% in every split. No unseen relations. The split is frozen.
 Evaluation Plan: end-to-end on test chains; soft and hard reported separately
 
 Findings: median 4 and max 118 instances per chain, one date per prompt, one wording per relation
@@ -131,3 +134,8 @@ Soft vs Hard Cases:
 Soft means (t1) equals (t3), and Hard means they differ; also explains the confusing "both neighbors differ" cases. The 72 soft are where both neighbors differ from the original object but equal each other. The 28 hard  are where they differ from the original and from each other.
 
 Unused chains: 78 of 633 chains give no Modify instance. 76 of them have relations absent from Modify (52 relations). The reason is unconfirmed, and it doesn't affect results.
+
+Adelle; 12/3/2026
+
+Seven subjects contain non-ASCII characters (Abdullah Gül, Gerhard Schröder, Ibrahim Boubacar Keïta, Kōichirō Genba, María Ángela Holguín, Oluṣẹgun Ọbasanjọ, Raúl Castro). check the T5 tokenizer round trip, we have to plan to match predicted subjects to the timeline's names.
+
