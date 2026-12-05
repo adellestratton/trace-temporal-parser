@@ -241,3 +241,5 @@ runs/, wandb/, lightning_logs/
 .DS_Store
 #anything holding passwords/API keys
 .env
+#Markos local docs (trace paper etc)
+auxiliary_docs/

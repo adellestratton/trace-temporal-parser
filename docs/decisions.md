@@ -139,3 +139,11 @@ Adelle; 12/3/2026
 
 Seven subjects contain non-ASCII characters (Abdullah Gül, Gerhard Schröder, Ibrahim Boubacar Keïta, Kōichirō Genba, María Ángela Holguín, Oluṣẹgun Ọbasanjọ, Raúl Castro). check the T5 tokenizer round trip, we have to plan to match predicted subjects to the timeline's names.
 
+- Markos 12/5/2026
+
+The TRACE paper reports chronological bleeding when the counterfactual is introduced into the weights of the model. 
+We do not intend to use this altered model; instead, we want to introduce the counterfactual in the prompt. 
+Decision: develop a baseline that demonstrates temporal bleeding when the counrterfactual is introduced in the prompt.
+
+The inference is run simalarly to the code of the TRACE paper. Examples where the original code is mimicked: no template used, do_sample=False (we want the highest-scoring token), padding choices for forming batches.
+
