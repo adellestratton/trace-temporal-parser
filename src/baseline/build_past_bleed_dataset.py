@@ -10,7 +10,7 @@ from pathlib import Path
 BENCHMARK_FILE = Path('data/raw/trace_repo/dataset/llama/tke_benchmark_modify.json')
 SPLITS_FILE = Path('data/processed/splits.json')
 OUT_FILE = Path('data/processed/baseline/past_bleed_prompts.jsonl')
-NUM_SAMPLES = 100
+NUM_SAMPLES = 500
 SEED = 42
 
 
