@@ -1,0 +1,35 @@
+{
+  "held_out_style": "regarding",
+  "generality_style_counts": {
+    "train": {
+      "specific_entity": 1239,
+      "on_date": 1142,
+      "regarding": 1144
+    },
+    "val": {
+      "regarding": 189,
+      "on_date": 180,
+      "specific_entity": 170
+    },
+    "test": {
+      "specific_entity": 338,
+      "on_date": 313,
+      "regarding": 310
+    }
+  },
+  "train_pairs": {
+    "before": 24675,
+    "after": 23531
+  },
+  "val_pairs": {
+    "before": 3773,
+    "after": 3584
+  },
+  "wording_test_pairs": 310,
+  "wording_control_pairs": 651,
+  "test_chains_in_wording_test": 78,
+  "relations_in_wording_test": 27,
+  "relations_with_only_held_out_style_in_train": [
+    "Accuse_of_human_rights_abuses"
+  ]
+}
