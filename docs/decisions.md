@@ -174,11 +174,13 @@ Free-form Stress Set (`data/processed/stress_set.jsonl`): can the parser handle 
     - Query types: 20 `fact_at_date`, 14 `next_after`, 8 `previous_before`
     - All 34 relations that occur in test chains (the other 13 of the 47 have no test chain)
     - 30 distinct subjects
-    - Tagged hard cases (counts from the script summary): {'date_words': 22, 'passive': 4, 'multi_rel': 29, 'date_first': 5, 'punct_name': 16, 'near_dup': 3, 'long_name': 3, 'non_ascii': 1}
+    - Tagged hard cases (counts from the script summary): {'date_words': 22, 'passive': 4, 'multi_rel': 34, 'date_first': 5, 'punct_name': 16, 'near_dup': 3, 'long_name': 3, 'non_ascii': 1}
     Tags: dates in words, date before the subject, passive sentences, long names,
     names with punctuation, a non-ASCII name (Oluṣẹgun Ọbasanjọ), near-duplicate
     subjects (Military (South Sudan) vs South Sudan; Special Court (Sierra Leone)),
     and subjects with several relations, where the verb decides the relation.
+
+    Gold check. Markos wrote all 42 gold targets independently; all 42 matched my intended query on every field (0 disagreements).
 
 Held-Out Wording Test (`data/processed/heldout_wording/`): can the parser handle a TRACE wording style it was never trained on? It's the 
 controlled test: same events, wording differs.

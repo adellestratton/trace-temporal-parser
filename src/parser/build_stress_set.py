@@ -141,7 +141,7 @@ QUESTIONS = [
     { #4
         'question':   'Nuri al-Maliki made a statement about what country on 2 June 2006?',
         'written_by': 'AS',
-        'tags':       ['date_words', 'punct_name'],
+        'tags':       ['date_words', 'punct_name', 'multi_rel'],
        # ---- gold target: filled in by the OTHER person ----
        'type':       'fact_at_date',         
        'subject':    'Nuri al-Maliki',            
@@ -163,7 +163,7 @@ QUESTIONS = [
     { #6
         'question':   'Where did the Police (South Korea) increase their power at on 2015-12-05?',
         'written_by': 'AS',
-        'tags':       ['punct_name'],
+        'tags':       ['punct_name', 'multi_rel'],
        # ---- gold target: filled in by the OTHER person ----
        'type':       'fact_at_date',         
        'subject':    'Police (South Korea)',            
@@ -185,7 +185,7 @@ QUESTIONS = [
     { #8
         'question':   'Where did Mahmoud Abbas visit on 2013-07-20?',
         'written_by': 'AS',
-        'tags':       [],
+        'tags':       ['multi_rel'],
        # ---- gold target: filled in by the OTHER person ----
        'type':       'fact_at_date',         
        'subject':    'Mahmoud Abbas',            
@@ -207,7 +207,7 @@ QUESTIONS = [
     { #10
         'question':   'On 2011-06-28, Kaoru Yosano made political demands with which country?',
         'written_by': 'AS',
-        'tags':       ['date_first'],
+        'tags':       ['date_first', 'multi_rel'],
        # ---- gold target: filled in by the OTHER person ----
        'type':       'fact_at_date',         
        'subject':    'Kaoru Yosano',            
@@ -229,7 +229,7 @@ QUESTIONS = [
     { #12
         'question':   'What country did Abhisit Vejjajiva break diplomatic relations with following 2009-04-14?',
         'written_by': 'AS',
-        'tags':       [],
+        'tags':       ['multi_rel'],
        # ---- gold target: filled in by the OTHER person ----
        'type':       'next_after',         
        'subject':    'Abhisit Vejjajiva',            
