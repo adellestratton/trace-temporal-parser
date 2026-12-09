@@ -1,0 +1,304 @@
+{
+  "method": "B2 majority",
+  "gold": "/Users/adellestratton/Downloads/Academia/M401 - Deep Neural Networks/Project/trace-temporal-parser/data/processed/val.jsonl",
+  "pred": "/Users/adellestratton/Downloads/Academia/M401 - Deep Neural Networks/Project/trace-temporal-parser/results/preds/b2_val.jsonl",
+  "card": "type: fact_at_date | subject: South Korea | relation: Make statement | date: 2009-11-10",
+  "overall": {
+    "n": 3773,
+    "exact": 0.0,
+    "type": 0.5714285714285714,
+    "subject": 0.0,
+    "relation": 0.40816326530612246,
+    "date": 0.0018552875695732839,
+    "invalid": 0.0
+  },
+  "breakdowns": {
+    "query_type": {
+      "fact_at_date": {
+        "n": 2156,
+        "exact": 0.0,
+        "type": 1.0,
+        "subject": 0.0,
+        "relation": 0.40816326530612246,
+        "date": 0.0018552875695732839,
+        "invalid": 0.0
+      },
+      "next_after": {
+        "n": 1078,
+        "exact": 0.0,
+        "type": 0.0,
+        "subject": 0.0,
+        "relation": 0.40816326530612246,
+        "date": 0.0018552875695732839,
+        "invalid": 0.0
+      },
+      "previous_before": {
+        "n": 539,
+        "exact": 0.0,
+        "type": 0.0,
+        "subject": 0.0,
+        "relation": 0.40816326530612246,
+        "date": 0.0018552875695732839,
+        "invalid": 0.0
+      }
+    },
+    "case_type": {
+      "Hard": {
+        "n": 182,
+        "exact": 0.0,
+        "type": 0.5714285714285714,
+        "subject": 0.0,
+        "relation": 0.038461538461538464,
+        "date": 0.0,
+        "invalid": 0.0
+      },
+      "Soft": {
+        "n": 3591,
+        "exact": 0.0,
+        "type": 0.5714285714285714,
+        "subject": 0.0,
+        "relation": 0.4269005847953216,
+        "date": 0.001949317738791423,
+        "invalid": 0.0
+      }
+    },
+    "metric": {
+      "future_locality": {
+        "n": 539,
+        "exact": 0.0,
+        "type": 1.0,
+        "subject": 0.0,
+        "relation": 0.40816326530612246,
+        "date": 0.0018552875695732839,
+        "invalid": 0.0
+      },
+      "generality": {
+        "n": 539,
+        "exact": 0.0,
+        "type": 1.0,
+        "subject": 0.0,
+        "relation": 0.40816326530612246,
+        "date": 0.0018552875695732839,
+        "invalid": 0.0
+      },
+      "history_locality": {
+        "n": 539,
+        "exact": 0.0,
+        "type": 1.0,
+        "subject": 0.0,
+        "relation": 0.40816326530612246,
+        "date": 0.0018552875695732839,
+        "invalid": 0.0
+      },
+      "reliability": {
+        "n": 539,
+        "exact": 0.0,
+        "type": 1.0,
+        "subject": 0.0,
+        "relation": 0.40816326530612246,
+        "date": 0.0018552875695732839,
+        "invalid": 0.0
+      },
+      "temporal_hop_backward": {
+        "n": 539,
+        "exact": 0.0,
+        "type": 0.0,
+        "subject": 0.0,
+        "relation": 0.40816326530612246,
+        "date": 0.0018552875695732839,
+        "invalid": 0.0
+      },
+      "temporal_hop_forward": {
+        "n": 539,
+        "exact": 0.0,
+        "type": 0.0,
+        "subject": 0.0,
+        "relation": 0.40816326530612246,
+        "date": 0.0018552875695732839,
+        "invalid": 0.0
+      },
+      "temporal_reasoning": {
+        "n": 539,
+        "exact": 0.0,
+        "type": 0.0,
+        "subject": 0.0,
+        "relation": 0.40816326530612246,
+        "date": 0.0018552875695732839,
+        "invalid": 0.0
+      }
+    },
+    "relation": {
+      "Consult": {
+        "n": 7,
+        "exact": 0.0,
+        "type": 0.5714285714285714,
+        "subject": 0.0,
+        "relation": 0.0,
+        "date": 0.0,
+        "invalid": 0.0
+      },
+      "Cooperate_economically": {
+        "n": 112,
+        "exact": 0.0,
+        "type": 0.5714285714285714,
+        "subject": 0.0,
+        "relation": 0.0,
+        "date": 0.0,
+        "invalid": 0.0
+      },
+      "Criticize_or_denounce": {
+        "n": 21,
+        "exact": 0.0,
+        "type": 0.5714285714285714,
+        "subject": 0.0,
+        "relation": 0.0,
+        "date": 0.0,
+        "invalid": 0.0
+      },
+      "Discuss_by_telephone": {
+        "n": 14,
+        "exact": 0.0,
+        "type": 0.5714285714285714,
+        "subject": 0.0,
+        "relation": 0.0,
+        "date": 0.0,
+        "invalid": 0.0
+      },
+      "Engage_in_diplomatic_cooperation": {
+        "n": 168,
+        "exact": 0.0,
+        "type": 0.5714285714285714,
+        "subject": 0.0,
+        "relation": 0.0,
+        "date": 0.0,
+        "invalid": 0.0
+      },
+      "Engage_in_negotiation": {
+        "n": 91,
+        "exact": 0.0,
+        "type": 0.5714285714285714,
+        "subject": 0.0,
+        "relation": 0.0,
+        "date": 0.0,
+        "invalid": 0.0
+      },
+      "Express_intent_to_cooperate_economically": {
+        "n": 7,
+        "exact": 0.0,
+        "type": 0.5714285714285714,
+        "subject": 0.0,
+        "relation": 0.0,
+        "date": 0.0,
+        "invalid": 0.0
+      },
+      "Express_intent_to_engage_in_diplomatic_cooperation_(such_as_policy_support)": {
+        "n": 238,
+        "exact": 0.0,
+        "type": 0.5714285714285714,
+        "subject": 0.0,
+        "relation": 0.0,
+        "date": 0.029411764705882353,
+        "invalid": 0.0
+      },
+      "Express_intent_to_meet_or_negotiate": {
+        "n": 476,
+        "exact": 0.0,
+        "type": 0.5714285714285714,
+        "subject": 0.0,
+        "relation": 0.0,
+        "date": 0.0,
+        "invalid": 0.0
+      },
+      "Impose_state_of_emergency_or_martial_law": {
+        "n": 49,
+        "exact": 0.0,
+        "type": 0.5714285714285714,
+        "subject": 0.0,
+        "relation": 0.0,
+        "date": 0.0,
+        "invalid": 0.0
+      },
+      "Make_a_visit": {
+        "n": 574,
+        "exact": 0.0,
+        "type": 0.5714285714285714,
+        "subject": 0.0,
+        "relation": 0.0,
+        "date": 0.0,
+        "invalid": 0.0
+      },
+      "Make_an_appeal_or_request": {
+        "n": 7,
+        "exact": 0.0,
+        "type": 0.5714285714285714,
+        "subject": 0.0,
+        "relation": 0.0,
+        "date": 0.0,
+        "invalid": 0.0
+      },
+      "Make_optimistic_comment": {
+        "n": 7,
+        "exact": 0.0,
+        "type": 0.5714285714285714,
+        "subject": 0.0,
+        "relation": 0.0,
+        "date": 0.0,
+        "invalid": 0.0
+      },
+      "Make_statement": {
+        "n": 1540,
+        "exact": 0.0,
+        "type": 0.5714285714285714,
+        "subject": 0.0,
+        "relation": 1.0,
+        "date": 0.0,
+        "invalid": 0.0
+      },
+      "Praise_or_endorse": {
+        "n": 84,
+        "exact": 0.0,
+        "type": 0.5714285714285714,
+        "subject": 0.0,
+        "relation": 0.0,
+        "date": 0.0,
+        "invalid": 0.0
+      },
+      "Reduce_or_break_diplomatic_relations": {
+        "n": 7,
+        "exact": 0.0,
+        "type": 0.5714285714285714,
+        "subject": 0.0,
+        "relation": 0.0,
+        "date": 0.0,
+        "invalid": 0.0
+      },
+      "Use_conventional_military_force": {
+        "n": 245,
+        "exact": 0.0,
+        "type": 0.5714285714285714,
+        "subject": 0.0,
+        "relation": 0.0,
+        "date": 0.0,
+        "invalid": 0.0
+      },
+      "Use_unconventional_violence": {
+        "n": 126,
+        "exact": 0.0,
+        "type": 0.5714285714285714,
+        "subject": 0.0,
+        "relation": 0.0,
+        "date": 0.0,
+        "invalid": 0.0
+      }
+    }
+  },
+  "error_types": {
+    "malformed": 0,
+    "wrong_type": 1617,
+    "wrong_subject": 3773,
+    "wrong_relation": 2233,
+    "wrong_date": 3766
+  },
+  "missing_predictions": 0,
+  "extra_predictions": 0
+}
