@@ -1,7 +1,6 @@
 # Data dictionary
 
 A field-by-field description of the data used in this project. Update it whenever a file or field changes.
-Items marked *(inferred)* come from reading examples, not from documentation. Confirm or correct them.
 
 Variant: TRACE, Llama-3.2-3B, Modify setting. Raw files live in `data/raw/trace_repo/dataset/llama/` and are never edited.
 
