@@ -205,4 +205,35 @@ controlled test: same events, wording differs.
     leak back in.
 
 This is the guiding for our LLM paraphrase experiment too. If training on paraphrased questions narrows the
-drop on these tests, the parser learnred meaning rather than word positions.
+drop on these tests, the parser learned meaning rather than word positions.
+
+
+Parser input: the question only; the UPDATE format is for B4 only
+
+**Decision:** The parser (T5-small, P1; the DeBERTa alternative, P2; and the rule
+baseline B3) reads **only the question** and writes a note card with **one date**: the
+date the question asks about. The edit (the made-up fact) is never shown to the
+parser. It goes straight to the timeline as structured data from
+`tke_test_cases_modify.json` (subject, relation, edit date, new object).
+
+The format `UPDATE: <edit sentence>. <question>` is used **only for baseline B4**, where a plain chatbot has to read the edit from text by itself.
+
+| Option | Parser input | Dates on the note card | Used for |
+|---|---|---|---|
+| A (chosen) | The question only | One: the date asked about | P1, P2, B3 |
+| B | `UPDATE: <edit>. <question>` | Two: the edit date and the asked date | B4 only |
+
+**Why option A:**
+- The edit record already gives the edit date and the new object as clean data.
+  Making the parser re-read them from text adds a way to fail and gains nothing.
+- Every TRACE question holds exactly one date, and the note card has one date box.
+  With the UPDATE text, the parser would have to guess which of two dates goes in
+  the box.
+- The timeline already scores 100% with correct note cards plus the edit record
+  (B0), so option A solves the task end to end.
+- Keeping the edit out of the text is what prevents chronological bleeding. The
+  timeline changes exactly one dated line, so neighbouring dates cannot be affected.
+  B4 shows what happens otherwise: about 25% correct on nearby dates in the first run.
+
+**Possible extension (out of scope for the midway report).** Option B, "read the edit
+from free text", would need a second output (edit date, new object).
