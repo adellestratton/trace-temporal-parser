@@ -110,10 +110,10 @@ QUESTIONS = [
         'written_by': 'AS',
         'tags':       ['date_words', 'passive', 'multi_rel'],
        # ---- gold target: filled in by the OTHER person ----
-       'type':       '',         
-       'subject':    '',            
-       'relation':   '',  
-       'date':       '',  
+       'type':       'fact_at_date',         
+       'subject':    'Cambodia',            
+       'relation':   'Criticize_or_denounce',  
+       'date':       '2015-06-12',  
        'gold_by':    'MK',              
     },
     { #2
@@ -121,10 +121,10 @@ QUESTIONS = [
         'written_by': 'AS',
         'tags':       ['date_first', 'punct_name', 'multi_rel'],
        # ---- gold target: filled in by the OTHER person ----
-       'type':       '',         
-       'subject':    '',            
-       'relation':   '',  
-       'date':       '',  
+       'type':       'fact_at_date',         
+       'subject':    'Government (France)',            
+       'relation':   'Impose_state_of_emergency_or_martial_law',  
+       'date':       '2005-11-08',  
        'gold_by':    'MK',    
     },
     { #3
@@ -132,10 +132,10 @@ QUESTIONS = [
         'written_by': 'AS',
         'tags':       ['date_words', 'multi_rel'],
        # ---- gold target: filled in by the OTHER person ----
-       'type':       '',         
-       'subject':    '',            
-       'relation':   '',  
-       'date':       '',  
+       'type':       'fact_at_date',         
+       'subject':    'Japan',            
+       'relation':   'Declare_truce,_ceasefire',  
+       'date':       '2006-02-05',  
        'gold_by':    'MK',    
     },
     { #4
@@ -143,10 +143,10 @@ QUESTIONS = [
         'written_by': 'AS',
         'tags':       ['date_words', 'punct_name'],
        # ---- gold target: filled in by the OTHER person ----
-       'type':       '',         
-       'subject':    '',            
-       'relation':   '',  
-       'date':       '',  
+       'type':       'fact_at_date',         
+       'subject':    'Nuri al-Maliki',            
+       'relation':   'Make_statement',  
+       'date':       '2006-06-02',  
        'gold_by':    'MK',    
     },
     { #5 
@@ -154,10 +154,10 @@ QUESTIONS = [
         'written_by': 'AS',
         'tags':       ['punct_name', 'near_dup'],
        # ---- gold target: filled in by the OTHER person ----
-       'type':       '',         
-       'subject':    '',            
-       'relation':   '',  
-       'date':       '',  
+       'type':       'fact_at_date',         
+       'subject':    'Special Court (Sierra Leone)',            
+       'relation':   'Arrest,_detain,_or_charge_with_legal_action',  
+       'date':       '2012-05-02',  
        'gold_by':    'MK',    
     },
     { #6
@@ -165,10 +165,10 @@ QUESTIONS = [
         'written_by': 'AS',
         'tags':       ['punct_name'],
        # ---- gold target: filled in by the OTHER person ----
-       'type':       '',         
-       'subject':    '',            
-       'relation':   '',  
-       'date':       '',  
+       'type':       'fact_at_date',         
+       'subject':    'Police (South Korea)',            
+       'relation':   'Mobilize_or_increase_police_power',  
+       'date':       '2015-12-05',  
        'gold_by':    'MK',    
     },
     { #7 
@@ -176,10 +176,10 @@ QUESTIONS = [
         'written_by': 'AS',
         'tags':       ['date_words', 'punct_name', 'multi_rel', 'near_dup'],
        # ---- gold target: filled in by the OTHER person ----
-       'type':       '',         
-       'subject':    '',            
-       'relation':   '',  
-       'date':       '',  
+       'type':       'fact_at_date',         
+       'subject':    'Military (South Sudan)',            
+       'relation':   'Accuse',  
+       'date':       '2015-11-19',  
        'gold_by':    'MK',    
     },
     { #8
@@ -187,10 +187,10 @@ QUESTIONS = [
         'written_by': 'AS',
         'tags':       [],
        # ---- gold target: filled in by the OTHER person ----
-       'type':       '',         
-       'subject':    '',            
-       'relation':   '',  
-       'date':       '',  
+       'type':       'fact_at_date',         
+       'subject':    'Mahmoud Abbas',            
+       'relation':   'Make_a_visit',  
+       'date':       '2013-07-20',  
        'gold_by':    'MK',    
     },
     { #9
@@ -198,10 +198,10 @@ QUESTIONS = [
         'written_by': 'AS',
         'tags':       ['multi_rel'],
        # ---- gold target: filled in by the OTHER person ----
-       'type':       '',         
-       'subject':    '',            
-       'relation':   '',  
-       'date':       '',  
+       'type':       'fact_at_date',         
+       'subject':    'Ma Ying Jeou',            
+       'relation':   'Make_optimistic_comment',  
+       'date':       '2008-04-29',  
        'gold_by':    'MK',    
     },
     { #10
@@ -209,10 +209,10 @@ QUESTIONS = [
         'written_by': 'AS',
         'tags':       ['date_first'],
        # ---- gold target: filled in by the OTHER person ----
-       'type':       '',         
-       'subject':    '',            
-       'relation':   '',  
-       'date':       '',  
+       'type':       'fact_at_date',         
+       'subject':    'Kaoru Yosano',            
+       'relation':   'Demand',  
+       'date':       '2011-06-28',  
        'gold_by':    'MK',    
     },
     { #11
@@ -220,10 +220,10 @@ QUESTIONS = [
         'written_by': 'AS',
         'tags':       ['passive'],
        # ---- gold target: filled in by the OTHER person ----
-       'type':       '',         
-       'subject':    '',            
-       'relation':   '',  
-       'date':       '',  
+       'type':       'fact_at_date',         
+       'subject':    'Human Rights Watch',            
+       'relation':   'Accuse_of_human_rights_abuses',  
+       'date':       '2011-09-04',  
        'gold_by':    'MK',    
     },
     { #12
@@ -231,10 +231,10 @@ QUESTIONS = [
         'written_by': 'AS',
         'tags':       [],
        # ---- gold target: filled in by the OTHER person ----
-       'type':       '',         
-       'subject':    '',            
-       'relation':   '',  
-       'date':       '',  
+       'type':       'next_after',         
+       'subject':    'Abhisit Vejjajiva',            
+       'relation':   'Reduce_or_break_diplomatic_relations',  
+       'date':       '2009-04-14',  
        'gold_by':    'MK',    
     },
     { #13
@@ -242,10 +242,10 @@ QUESTIONS = [
         'written_by': 'AS',
         'tags':       ['date_words', 'date_first', 'multi_rel'],
        # ---- gold target: filled in by the OTHER person ----
-       'type':       '',         
-       'subject':    '',            
-       'relation':   '',  
-       'date':       '',  
+       'type':       'previous_before',         
+       'subject':    'Japan',            
+       'relation':   'Reduce_or_break_diplomatic_relations',  
+       'date':       '2012-08-10',  
        'gold_by':    'MK',    
     },
     { #14
@@ -253,10 +253,10 @@ QUESTIONS = [
         'written_by': 'AS',
         'tags':       ['multi_rel'],
        # ---- gold target: filled in by the OTHER person ----
-       'type':       '',         
-       'subject':    '',            
-       'relation':   '',  
-       'date':       '',  
+       'type':       'next_after',         
+       'subject':    'Thailand',            
+       'relation':   'Make_a_visit',  
+       'date':       '2008-07-24',  
        'gold_by':    'MK',    
     },
     { #15
@@ -264,10 +264,10 @@ QUESTIONS = [
         'written_by': 'AS',
         'tags':       ['multi_rel'],
        # ---- gold target: filled in by the OTHER person ----
-       'type':       '',         
-       'subject':    '',            
-       'relation':   '',  
-       'date':       '',  
+       'type':       'previous_before',         
+       'subject':    'Yasuo Fukuda',            
+       'relation':   'Make_optimistic_comment',  
+       'date':       '2007-12-28',  
        'gold_by':    'MK',    
     },
     { #16
@@ -275,10 +275,10 @@ QUESTIONS = [
         'written_by': 'AS',
         'tags':       ['multi_rel'],
        # ---- gold target: filled in by the OTHER person ----
-       'type':       '',         
-       'subject':    '',            
-       'relation':   '',  
-       'date':       '',  
+       'type':       'next_after',         
+       'subject':    'Cambodia',            
+       'relation':   'Express_intent_to_engage_in_diplomatic_cooperation_(such_as_policy_support)',  
+       'date':       '2012-04-21',  
        'gold_by':    'MK',    
     },
     { #17
@@ -286,10 +286,10 @@ QUESTIONS = [
         'written_by': 'AS',
         'tags':       ['date_first', 'multi_rel'],
        # ---- gold target: filled in by the OTHER person ----
-       'type':       '',         
-       'subject':    '',            
-       'relation':   '',  
-       'date':       '',  
+       'type':       'previous_before',         
+       'subject':    'Cambodia',            
+       'relation':   'Express_intent_to_engage_in_diplomatic_cooperation_(such_as_policy_support)',  
+       'date':       '2013-12-15',  
        'gold_by':    'MK',    
     },
     { #18
@@ -297,10 +297,10 @@ QUESTIONS = [
         'written_by': 'AS',
         'tags':       ['date_first', 'multi_rel'],
        # ---- gold target: filled in by the OTHER person ----
-       'type':       '',         
-       'subject':    '',            
-       'relation':   '',  
-       'date':       '',  
+       'type':       'previous_before',         
+       'subject':    'Cambodia',            
+       'relation':   'Reject_plan,_agreement_to_settle_dispute',  
+       'date':       '2011-04-19',  
        'gold_by':    'MK',    
     },
     { #19
@@ -308,10 +308,10 @@ QUESTIONS = [
         'written_by': 'AS',
         'tags':       ['multi_rel'],
        # ---- gold target: filled in by the OTHER person ----
-       'type':       '',         
-       'subject':    '',            
-       'relation':   '',  
-       'date':       '',  
+       'type':       'next_after',         
+       'subject':    'Benjamin Netanyahu',            
+       'relation':   'Criticize_or_denounce',  
+       'date':       '2011-10-12',  
        'gold_by':    'MK',    
     },
     { #20
@@ -319,10 +319,10 @@ QUESTIONS = [
         'written_by': 'AS',
         'tags':       ['date_words', 'long_name', 'multi_rel'],
        # ---- gold target: filled in by the OTHER person ----
-       'type':       '',         
-       'subject':    '',            
-       'relation':   '',  
-       'date':       '',  
+       'type':       'previous_before',         
+       'subject':    'Association of Southeast Asian Nations',            
+       'relation':   'Make_a_visit',  
+       'date':       '2009-08-17',  
        'gold_by':    'MK',    
     },
     { #21
@@ -330,10 +330,10 @@ QUESTIONS = [
         'written_by': 'AS',
         'tags':       ['date_words', 'long_name', 'multi_rel'],
        # ---- gold target: filled in by the OTHER person ----
-       'type':       '',         
-       'subject':    '',            
-       'relation':   '',  
-       'date':       '',  
+       'type':       'next_after',         
+       'subject':    'Association of Southeast Asian Nations',            
+       'relation':   'Engage_in_diplomatic_cooperation',  
+       'date':       '2005-10-26',  
        'gold_by':    'MK',    
     },
     { #22
@@ -341,10 +341,10 @@ QUESTIONS = [
         'written_by': 'AS',
         'tags':       ['long_name', 'multi_rel'],
        # ---- gold target: filled in by the OTHER person ----
-       'type':       '',         
-       'subject':    '',            
-       'relation':   '',  
-       'date':       '',  
+       'type':       'next_after',         
+       'subject':    'Association of Southeast Asian Nations',            
+       'relation':   'Accuse',  
+       'date':       '2011-02-08',  
        'gold_by':    'MK',    
     },
     { #23
@@ -352,10 +352,10 @@ QUESTIONS = [
         'written_by': 'AS',
         'tags':       ['date_words', 'multi_rel'],
        # ---- gold target: filled in by the OTHER person ----
-       'type':       '',         
-       'subject':    '',            
-       'relation':   '',  
-       'date':       '',  
+       'type':       'next_after',         
+       'subject':    'Alexis Tsipras',            
+       'relation':   'Make_an_appeal_or_request',  
+       'date':       '2015-06-06',  
        'gold_by':    'MK',    
     },
     { #24
@@ -363,10 +363,10 @@ QUESTIONS = [
         'written_by': 'AS',
         'tags':       ['punct_name'],
        # ---- gold target: filled in by the OTHER person ----
-       'type':       '',         
-       'subject':    '',            
-       'relation':   '',  
-       'date':       '',  
+       'type':       'next_after',         
+       'subject':    'Business (Taiwan)',            
+       'relation':   'Cooperate_economically',  
+       'date':       '2011-09-03',  
        'gold_by':    'MK',    
     },
     { #25
@@ -374,10 +374,10 @@ QUESTIONS = [
         'written_by': 'AS',
         'tags':       ['punct_name'],
        # ---- gold target: filled in by the OTHER person ----
-       'type':       '',         
-       'subject':    '',            
-       'relation':   '',  
-       'date':       '',  
+       'type':       'fact_at_date',         
+       'subject':    'Government (Nigeria)',            
+       'relation':   'Use_conventional_military_force',  
+       'date':       '2015-10-14',  
        'gold_by':    'MK',    
     },
     { #26
@@ -385,10 +385,10 @@ QUESTIONS = [
         'written_by': 'AS',
         'tags':       ['date_words', 'non_ascii'],
        # ---- gold target: filled in by the OTHER person ----
-       'type':       '',         
-       'subject':    '',            
-       'relation':   '',  
-       'date':       '',  
+       'type':       'previous_before',         
+       'subject':    'Oluṣẹgun Ọbasanjọ',            
+       'relation':   'Make_statement',  
+       'date':       '2007-06-27',  
        'gold_by':    'MK',    
     },
     { #27
@@ -396,10 +396,10 @@ QUESTIONS = [
         'written_by': 'AS',
         'tags':       ['date_words', 'punct_name', 'multi_rel'],
        # ---- gold target: filled in by the OTHER person ----
-       'type':       '',         
-       'subject':    '',            
-       'relation':   '',  
-       'date':       '',  
+       'type':       'fact_at_date',         
+       'subject':    'Armed Gang (Thailand)',            
+       'relation':   'Use_unconventional_violence',  
+       'date':       '2006-10-18',  
        'gold_by':    'MK',    
     },
     { #28
@@ -407,10 +407,10 @@ QUESTIONS = [
         'written_by': 'AS',
         'tags':       ['date_words', 'multi_rel'],
        # ---- gold target: filled in by the OTHER person ----
-       'type':       '',         
-       'subject':    '',            
-       'relation':   '',  
-       'date':       '',  
+       'type':       'fact_at_date',         
+       'subject':    'UN Security Council',            
+       'relation':   'Threaten',  
+       'date':       '2006-01-10',  
        'gold_by':    'MK',    
     },
     { #29
@@ -418,10 +418,10 @@ QUESTIONS = [
         'written_by': 'AS',
         'tags':       ['punct_name', 'multi_rel'],
        # ---- gold target: filled in by the OTHER person ----
-       'type':       '',         
-       'subject':    '',            
-       'relation':   '',  
-       'date':       '',  
+       'type':       'next_after',         
+       'subject':    'Armed Rebel (Yemen)',            
+       'relation':   'Retreat_or_surrender_militarily',  
+       'date':       '2015-04-20',  
        'gold_by':    'MK',    
     },
     { #30
@@ -429,10 +429,10 @@ QUESTIONS = [
         'written_by': 'AS',
         'tags':       ['punct_name'],
        # ---- gold target: filled in by the OTHER person ----
-       'type':       '',         
-       'subject':    '',            
-       'relation':   '',  
-       'date':       '',  
+       'type':       'fact_at_date',         
+       'subject':    'Military (New Zealand)',            
+       'relation':   'Provide_military_aid',  
+       'date':       '2015-08-19',  
        'gold_by':    'MK',    
     },
     { #31
@@ -440,10 +440,10 @@ QUESTIONS = [
         'written_by': 'AS',
         'tags':       ['date_words', 'punct_name', 'multi_rel'],
        # ---- gold target: filled in by the OTHER person ----
-       'type':       '',         
-       'subject':    '',            
-       'relation':   '',  
-       'date':       '',  
+       'type':       'next_after',         
+       'subject':    'Citizen (Thailand)',            
+       'relation':   'Occupy_territory',  
+       'date':       '2008-08-30',  
        'gold_by':    'MK',    
     },
     { #32
@@ -451,10 +451,10 @@ QUESTIONS = [
         'written_by': 'AS',
         'tags':       ['date_words', 'punct_name', 'multi_rel', 'near_dup'],
        # ---- gold target: filled in by the OTHER person ----
-       'type':       '',         
-       'subject':    '',            
-       'relation':   '',  
-       'date':       '',  
+       'type':       'fact_at_date',         
+       'subject':    'Military (South Sudan)',            
+       'relation':   'Mobilize_or_increase_armed_forces',  
+       'date':       '2014-01-04',  
        'gold_by':    'MK',    
     },
     { #33
@@ -462,10 +462,10 @@ QUESTIONS = [
         'written_by': 'AS',
         'tags':       ['date_words', 'multi_rel'],
        # ---- gold target: filled in by the OTHER person ----
-       'type':       '',         
-       'subject':    '',            
-       'relation':   '',  
-       'date':       '',  
+       'type':       'next_after',         
+       'subject':    'Japan',            
+       'relation':   'Impose_embargo,_boycott,_or_sanctions',  
+       'date':       '2007-10-27',  
        'gold_by':    'MK',    
     },
     { #34
@@ -473,10 +473,10 @@ QUESTIONS = [
         'written_by': 'AS',
         'tags':       ['date_words', 'multi_rel'],
        # ---- gold target: filled in by the OTHER person ----
-       'type':       '',         
-       'subject':    '',            
-       'relation':   '',  
-       'date':       '',  
+       'type':       'fact_at_date',         
+       'subject':    'South Korea',            
+       'relation':   'Grant_asylum',  
+       'date':       '2010-11-15',  
        'gold_by':    'MK',    
     },
     { #35
@@ -484,10 +484,10 @@ QUESTIONS = [
         'written_by': 'AS',
         'tags':       [],
        # ---- gold target: filled in by the OTHER person ----
-       'type':       '',         
-       'subject':    '',            
-       'relation':   '',  
-       'date':       '',  
+       'type':       'fact_at_date',         
+       'subject':    'Jack Straw',            
+       'relation':   'Express_intent_to_meet_or_negotiate',  
+       'date':       '2014-01-01',  
        'gold_by':    'MK',    
     },
     { #36
@@ -495,10 +495,10 @@ QUESTIONS = [
         'written_by': 'AS',
         'tags':       ['date_words', 'multi_rel'],
        # ---- gold target: filled in by the OTHER person ----
-       'type':       '',         
-       'subject':    '',            
-       'relation':   '',  
-       'date':       '',  
+       'type':       'previous_before',         
+       'subject':    'Ma Ying Jeou',            
+       'relation':   'Express_intent_to_de-escalate_military_engagement',  
+       'date':       '2013-11-15',  
        'gold_by':    'MK',    
     },
     { #37
@@ -506,10 +506,10 @@ QUESTIONS = [
         'written_by': 'AS',
         'tags':       ['date_words', 'multi_rel'],
        # ---- gold target: filled in by the OTHER person ----
-       'type':       '',         
-       'subject':    '',            
-       'relation':   '',  
-       'date':       '',  
+       'type':       'next_after',         
+       'subject':    'Japan',            
+       'relation':   'Express_intent_to_cooperate',  
+       'date':       '2008-03-06',  
        'gold_by':    'MK',    
     },
     { #38
@@ -517,10 +517,10 @@ QUESTIONS = [
         'written_by': 'AS',
         'tags':       ['date_words', 'punct_name', 'passive'],
        # ---- gold target: filled in by the OTHER person ----
-       'type':       '',         
-       'subject':    '',            
-       'relation':   '',  
-       'date':       '',  
+       'type':       'previous_before',         
+       'subject':    'Citizen (Mauritania)',            
+       'relation':   'Demonstrate_or_rally',  
+       'date':       '2015-01-23',  
        'gold_by':    'MK',    
     },
     { #39
@@ -528,10 +528,10 @@ QUESTIONS = [
         'written_by': 'AS',
         'tags':       ['date_words', 'punct_name', 'multi_rel', 'passive'],
        # ---- gold target: filled in by the OTHER person ----
-       'type':       '',         
-       'subject':    '',            
-       'relation':   '',  
-       'date':       '',  
+       'type':       'next_after',         
+       'subject':    'Government (France)',            
+       'relation':   'Demonstrate_military_or_police_power',  
+       'date':       '2014-09-26',  
        'gold_by':    'MK',    
     },
     { #40
@@ -539,10 +539,10 @@ QUESTIONS = [
         'written_by': 'AS',
         'tags':       ['date_words', 'multi_rel'],
        # ---- gold target: filled in by the OTHER person ----
-       'type':       '',         
-       'subject':    '',            
-       'relation':   '',  
-       'date':       '',  
+       'type':       'fact_at_date',         
+       'subject':    'Yoshihiko Noda',            
+       'relation':   'Consult',  
+       'date':       '2012-04-10',  
        'gold_by':    'MK',    
     },
     { #41
@@ -550,10 +550,10 @@ QUESTIONS = [
         'written_by': 'AS',
         'tags':       ['date_words', 'punct_name', 'multi_rel'],
        # ---- gold target: filled in by the OTHER person ----
-       'type':       '',         
-       'subject':    '',            
-       'relation':   '',  
-       'date':       '',  
+       'type':       'fact_at_date',         
+       'subject':    'Police (Malaysia)',            
+       'relation':   'Confiscate_property',  
+       'date':       '2006-07-10',  
        'gold_by':    'MK',    
     },
     { #42
@@ -561,10 +561,10 @@ QUESTIONS = [
         'written_by': 'AS',
         'tags':       ['date_words', 'punct_name', 'multi_rel'],
        # ---- gold target: filled in by the OTHER person ----
-       'type':       '',         
-       'subject':    '',            
-       'relation':   '',  
-       'date':       '',  
+       'type':       'next_after',         
+       'subject':    'Armed Gang (Thailand)',            
+       'relation':   'Conduct_suicide,_car,_or_other_non-military_bombing',  
+       'date':       '2005-08-18',  
        'gold_by':    'MK',    
     }
 ]
