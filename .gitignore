@@ -232,9 +232,14 @@ models/*
 data/raw/*
 !data/raw/.gitkeep
 #model weight files
-*.pt, *.bin, *.safetensors, *.ckpt
+*.pt 
+*.bin 
+*.safetensors 
+*.ckpt
 #training log folders
-runs/, wandb/, lightning_logs/
+runs/ 
+wandb/ 
+lightning_logs/
 #jupyter autosave junk
 .ipynb_checkpoints/
 #macOS junk
