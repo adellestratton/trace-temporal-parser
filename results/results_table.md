@@ -48,6 +48,6 @@ Accuracy uses TRACE's lenient containment rule. Bleeding rate = share of answers
 made-up object.
 
 | Run | With UPDATE | Without UPDATE (control) | Bleeding rate | Notes | Commit |
-|---|---|---|---|---|---|---|
-| Future-locality (date after the edit) |  4.20%  | 14.40% | 53.20% | 42.60% Contain Neither Correct nor Bled Answer| |
-| History-locality (date before the edit) |  5.40%  | 14.20% | 54.40% | First run; to finish | 0% Both, 40.20% Contain Neither Correct nor Bled Answer. |
+|---|---|---|---|---|---|
+| Future-locality (date after the edit) | 4.20% | 14.40% | 53.20% | 42.60% contain neither correct nor bled answer | `6c99025` |
+| History-locality (date before the edit) | 5.40% | 14.20% | 54.40% | 40.20% contain neither correct nor bled answer | `6c99025` |
