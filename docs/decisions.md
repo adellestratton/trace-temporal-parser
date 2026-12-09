@@ -147,3 +147,62 @@ Decision: develop a baseline that demonstrates temporal bleeding when the counrt
 
 The inference is run simalarly to the code of the TRACE paper. Examples where the original code is mimicked: no template used, do_sample=False (we want the highest-scoring token), padding choices for forming batches.
 
+
+Adelle; 12/9/2026
+We need sets/tests because the parser could memorize the templates without understanding the questions. 
+A few regex rules are expected to do the same, too. They're test only, not used for training/model selection.
+
+Free-form Stress Set (`data/processed/stress_set.jsonl`): can the parser handle questions in everyday wording that TRACE never uses? The neural parser has to beat our baseline B3.
+
+    Writing: 42 questions written by hand by me; all gold targets written
+    independently by you (Markos).  The script enforces this
+    (`written_by` ≠ `gold_by`). No LLM wrote any question: the paraphrase experiment
+    trains on LLM-written text, and an LLM-written stress set would only measure whether
+    the parser learned that LLM's style.
+
+    Source of facts: Every question uses a real event from a **test chain** (ICEWS
+    records in `temporal_chains.json`), so the parser has never seen the subject's chain
+    in training and every question has a real answer. This also lets the set run
+    end-to-end through the timeline in Step 8.
+
+    Checks (`src/parser/build_stress_set.py`): relation is one of the 47 labels;
+    valid ISO date; subject copied exactly; date present in the text (ISO or in words);
+    chain exists and is not a train chain; no copied TRACE prompt; target survives the
+    `parse_target` round trip; warning if a question reuses a TRACE verb phrase.
+
+    Contents:
+    - Query types: 20 `fact_at_date`, 14 `next_after`, 8 `previous_before`
+    - All 34 relations that occur in test chains (the other 13 of the 47 have no test chain)
+    - 30 distinct subjects
+    - Tagged hard cases (counts from the script summary): ___
+    Tags: dates in words, date before the subject, passive sentences, long names,
+    names with punctuation, a non-ASCII name (Oluṣẹgun Ọbasanjọ), near-duplicate
+    subjects (Military (South Sudan) vs South Sudan; Special Court (Sierra Leone)),
+    and subjects with several relations, where the verb decides the relation.
+
+Held-Out Wording Test (`data/processed/heldout_wording/`): can the parser handle a TRACE wording style it was never trained on? It's the 
+controlled test: same events, wording differs.
+    - Generality prompts are labelled by their opening words (`label_style` in
+    `src/parser/build_wording_test.py`): `specific_entity` ("The specific entity…"),
+    `regarding` ("Regarding the…"), `on_date` ("On D, the…"). Every generality prompt
+    matches exactly one style. Train counts: 1,239 / 1,144 / 1,142.
+    - Held-out style: **`regarding`**. Only generality prompts in that style are
+    removed. The other six metrics stay. Train: 24,675 → 23,531 pairs. Val:
+    3,773 → 3,584 pairs. Val is filtered too, so model selection never sees the
+    held-out style.
+    - A variant of T5 is trained on `train_minus_regarding.jsonl`, with its checkpoint
+    chosen on `val_minus_regarding.jsonl`. It is scored on
+    `wording_test_regarding.jsonl` (310 test pairs, 78 chains, 27 relations) and on
+    `wording_control_regarding.jsonl` (651 pairs from the same test chains in the two
+    seen styles). Because the chains are identical, the exact-match gap between the
+    two measures the cost of unseen wording alone.
+    - All 47 relations remain in training. One relation, `Accuse_of_human_rights_abuses`,
+    has only `regarding`-style generality prompts in train, so the variant sees no
+    generality prompt for it. Expect errors there. (Each style has one relation like this.)
+    - If paraphrases are ever used to train this variant, paraphrase from
+    `train_minus_regarding.jsonl` and drop any paraphrase that starts with
+    "Regarding the" or contains "the target was", so the held-out wording cannot
+    leak back in.
+
+This is the guiding for our LLM paraphrase experiment too. If training on paraphrased questions narrows the
+drop on these tests, the parser learnred meaning rather than word positions.
