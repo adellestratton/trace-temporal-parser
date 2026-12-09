@@ -1,0 +1,315 @@
+{
+  "method": "B3 templates",
+  "train": "data/processed/heldout_wording/train_minus_regarding.jsonl",
+  "gold": "data/processed/heldout_wording/wording_test_regarding.jsonl",
+  "pred": "/Users/adellestratton/Downloads/Academia/M401 - Deep Neural Networks/Project/trace-temporal-parser/results/preds/b3_wording_test_regarding_minus_regarding.jsonl",
+  "n_templates": 318,
+  "template_match_rate": 0.0,
+  "overall": {
+    "n": 310,
+    "exact": 0.6806451612903226,
+    "type": 1.0,
+    "subject": 0.6967741935483871,
+    "relation": 0.9838709677419355,
+    "date": 1.0,
+    "invalid": 0.0
+  },
+  "breakdowns": {
+    "query_type": {
+      "fact_at_date": {
+        "n": 310,
+        "exact": 0.6806451612903226,
+        "type": 1.0,
+        "subject": 0.6967741935483871,
+        "relation": 0.9838709677419355,
+        "date": 1.0,
+        "invalid": 0.0
+      }
+    },
+    "case_type": {
+      "Hard": {
+        "n": 39,
+        "exact": 0.7948717948717948,
+        "type": 1.0,
+        "subject": 0.7948717948717948,
+        "relation": 1.0,
+        "date": 1.0,
+        "invalid": 0.0
+      },
+      "Soft": {
+        "n": 271,
+        "exact": 0.6642066420664207,
+        "type": 1.0,
+        "subject": 0.6826568265682657,
+        "relation": 0.981549815498155,
+        "date": 1.0,
+        "invalid": 0.0
+      }
+    },
+    "metric": {
+      "generality": {
+        "n": 310,
+        "exact": 0.6806451612903226,
+        "type": 1.0,
+        "subject": 0.6967741935483871,
+        "relation": 0.9838709677419355,
+        "date": 1.0,
+        "invalid": 0.0
+      }
+    },
+    "relation": {
+      "Accuse": {
+        "n": 12,
+        "exact": 1.0,
+        "type": 1.0,
+        "subject": 1.0,
+        "relation": 1.0,
+        "date": 1.0,
+        "invalid": 0.0
+      },
+      "Accuse_of_human_rights_abuses": {
+        "n": 1,
+        "exact": 0.0,
+        "type": 1.0,
+        "subject": 0.0,
+        "relation": 1.0,
+        "date": 1.0,
+        "invalid": 0.0
+      },
+      "Arrest,_detain,_or_charge_with_legal_action": {
+        "n": 12,
+        "exact": 0.5833333333333334,
+        "type": 1.0,
+        "subject": 0.5833333333333334,
+        "relation": 1.0,
+        "date": 1.0,
+        "invalid": 0.0
+      },
+      "Conduct_suicide,_car,_or_other_non-military_bombing": {
+        "n": 1,
+        "exact": 0.0,
+        "type": 1.0,
+        "subject": 0.0,
+        "relation": 1.0,
+        "date": 1.0,
+        "invalid": 0.0
+      },
+      "Confiscate_property": {
+        "n": 11,
+        "exact": 1.0,
+        "type": 1.0,
+        "subject": 1.0,
+        "relation": 1.0,
+        "date": 1.0,
+        "invalid": 0.0
+      },
+      "Cooperate_economically": {
+        "n": 5,
+        "exact": 0.0,
+        "type": 1.0,
+        "subject": 0.0,
+        "relation": 1.0,
+        "date": 1.0,
+        "invalid": 0.0
+      },
+      "Criticize_or_denounce": {
+        "n": 18,
+        "exact": 0.8333333333333334,
+        "type": 1.0,
+        "subject": 0.8333333333333334,
+        "relation": 1.0,
+        "date": 1.0,
+        "invalid": 0.0
+      },
+      "Declare_truce,_ceasefire": {
+        "n": 3,
+        "exact": 1.0,
+        "type": 1.0,
+        "subject": 1.0,
+        "relation": 1.0,
+        "date": 1.0,
+        "invalid": 0.0
+      },
+      "Demand": {
+        "n": 1,
+        "exact": 1.0,
+        "type": 1.0,
+        "subject": 1.0,
+        "relation": 1.0,
+        "date": 1.0,
+        "invalid": 0.0
+      },
+      "Demonstrate_or_rally": {
+        "n": 1,
+        "exact": 0.0,
+        "type": 1.0,
+        "subject": 0.0,
+        "relation": 1.0,
+        "date": 1.0,
+        "invalid": 0.0
+      },
+      "Engage_in_diplomatic_cooperation": {
+        "n": 57,
+        "exact": 0.6140350877192983,
+        "type": 1.0,
+        "subject": 0.6140350877192983,
+        "relation": 1.0,
+        "date": 1.0,
+        "invalid": 0.0
+      },
+      "Express_intent_to_cooperate": {
+        "n": 5,
+        "exact": 0.0,
+        "type": 1.0,
+        "subject": 1.0,
+        "relation": 0.0,
+        "date": 1.0,
+        "invalid": 0.0
+      },
+      "Express_intent_to_engage_in_diplomatic_cooperation_(such_as_policy_support)": {
+        "n": 1,
+        "exact": 1.0,
+        "type": 1.0,
+        "subject": 1.0,
+        "relation": 1.0,
+        "date": 1.0,
+        "invalid": 0.0
+      },
+      "Express_intent_to_meet_or_negotiate": {
+        "n": 17,
+        "exact": 0.7058823529411765,
+        "type": 1.0,
+        "subject": 0.7058823529411765,
+        "relation": 1.0,
+        "date": 1.0,
+        "invalid": 0.0
+      },
+      "Make_a_visit": {
+        "n": 9,
+        "exact": 0.6666666666666666,
+        "type": 1.0,
+        "subject": 0.6666666666666666,
+        "relation": 1.0,
+        "date": 1.0,
+        "invalid": 0.0
+      },
+      "Make_optimistic_comment": {
+        "n": 2,
+        "exact": 1.0,
+        "type": 1.0,
+        "subject": 1.0,
+        "relation": 1.0,
+        "date": 1.0,
+        "invalid": 0.0
+      },
+      "Make_statement": {
+        "n": 69,
+        "exact": 0.4927536231884058,
+        "type": 1.0,
+        "subject": 0.4927536231884058,
+        "relation": 1.0,
+        "date": 1.0,
+        "invalid": 0.0
+      },
+      "Mobilize_or_increase_armed_forces": {
+        "n": 4,
+        "exact": 1.0,
+        "type": 1.0,
+        "subject": 1.0,
+        "relation": 1.0,
+        "date": 1.0,
+        "invalid": 0.0
+      },
+      "Mobilize_or_increase_police_power": {
+        "n": 8,
+        "exact": 1.0,
+        "type": 1.0,
+        "subject": 1.0,
+        "relation": 1.0,
+        "date": 1.0,
+        "invalid": 0.0
+      },
+      "Occupy_territory": {
+        "n": 8,
+        "exact": 1.0,
+        "type": 1.0,
+        "subject": 1.0,
+        "relation": 1.0,
+        "date": 1.0,
+        "invalid": 0.0
+      },
+      "Provide_military_aid": {
+        "n": 1,
+        "exact": 0.0,
+        "type": 1.0,
+        "subject": 0.0,
+        "relation": 1.0,
+        "date": 1.0,
+        "invalid": 0.0
+      },
+      "Reduce_or_break_diplomatic_relations": {
+        "n": 4,
+        "exact": 1.0,
+        "type": 1.0,
+        "subject": 1.0,
+        "relation": 1.0,
+        "date": 1.0,
+        "invalid": 0.0
+      },
+      "Reject_plan,_agreement_to_settle_dispute": {
+        "n": 2,
+        "exact": 1.0,
+        "type": 1.0,
+        "subject": 1.0,
+        "relation": 1.0,
+        "date": 1.0,
+        "invalid": 0.0
+      },
+      "Retreat_or_surrender_militarily": {
+        "n": 5,
+        "exact": 1.0,
+        "type": 1.0,
+        "subject": 1.0,
+        "relation": 1.0,
+        "date": 1.0,
+        "invalid": 0.0
+      },
+      "Threaten": {
+        "n": 3,
+        "exact": 1.0,
+        "type": 1.0,
+        "subject": 1.0,
+        "relation": 1.0,
+        "date": 1.0,
+        "invalid": 0.0
+      },
+      "Use_conventional_military_force": {
+        "n": 40,
+        "exact": 0.9,
+        "type": 1.0,
+        "subject": 0.9,
+        "relation": 1.0,
+        "date": 1.0,
+        "invalid": 0.0
+      },
+      "Use_unconventional_violence": {
+        "n": 10,
+        "exact": 0.2,
+        "type": 1.0,
+        "subject": 0.2,
+        "relation": 1.0,
+        "date": 1.0,
+        "invalid": 0.0
+      }
+    }
+  },
+  "error_types": {
+    "malformed": 0,
+    "wrong_type": 0,
+    "wrong_subject": 94,
+    "wrong_relation": 5,
+    "wrong_date": 0
+  },
+  "missing_predictions": 0,
+  "extra_predictions": 0
+}
