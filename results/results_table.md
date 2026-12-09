@@ -47,7 +47,7 @@ prompts from test chains; **Control** = 651 prompts from the same chains in the 
 Accuracy uses TRACE's lenient containment rule. Bleeding rate = share of answers that contain the
 made-up object.
 
-| Run | Rows | With UPDATE | Without UPDATE (control) | Bleeding rate | Notes | Commit |
+| Run | With UPDATE | Without UPDATE (control) | Bleeding rate | Notes | Commit |
 |---|---|---|---|---|---|---|
-| Future-locality (date after the edit) | 100 of 500 | 24% | | | First run; to finish | |
-| History-locality (date before the edit) | 100 of 500 | 26% | | | First run; to finish | |
+| Future-locality (date after the edit) |  4.20%  | 14.40% | 53.20% | 42.60% Contain Neither Correct nor Bled Answer| |
+| History-locality (date before the edit) |  5.40%  | 14.20% | 54.40% | First run; to finish | 0% Both, 40.20% Contain Neither Correct nor Bled Answer. |
