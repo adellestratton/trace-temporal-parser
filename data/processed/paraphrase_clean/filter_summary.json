@@ -1,0 +1,46 @@
+{
+  "train": {
+    "original_file": "train.jsonl",
+    "paraphrases_checked": 24675,
+    "skipped_by_restrict_to": 0,
+    "kept": 23407,
+    "dropped": 1268,
+    "drop_reasons": {
+      "subject_not_exact": 514,
+      "heldout_style": 470,
+      "date_not_found": 74,
+      "direction_missing_before_word": 66,
+      "date_wrong": 48,
+      "direction_missing_after_word": 40,
+      "date_without_year": 35,
+      "direction_has_before_word": 25,
+      "direction_added_to_fact_question": 14,
+      "llm_artifact": 11,
+      "unchanged": 7,
+      "direction_has_after_word": 2
+    },
+    "plus_para_rows": 48082
+  },
+  "val": {
+    "original_file": "val.jsonl",
+    "paraphrases_checked": 3773,
+    "skipped_by_restrict_to": 0,
+    "kept": 3645,
+    "dropped": 128,
+    "drop_reasons": {
+      "heldout_style": 64,
+      "subject_not_exact": 25,
+      "date_without_year": 14,
+      "direction_missing_before_word": 8,
+      "llm_artifact": 7,
+      "date_wrong": 7,
+      "direction_missing_after_word": 4,
+      "direction_has_before_word": 3,
+      "direction_has_after_word": 2,
+      "date_not_found": 2,
+      "unchanged": 1,
+      "direction_added_to_fact_question": 1
+    },
+    "plus_para_rows": 7418
+  }
+}
