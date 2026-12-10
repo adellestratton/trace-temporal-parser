@@ -240,3 +240,7 @@ The format `UPDATE: <edit sentence>. <question>` is used **only for baseline B4*
 **Possible extension (out of scope for the midway report).** Option B, "read the edit
 from free text", would need a second output (edit date, new object).
 
+Markos; 12/10/2026
+Created augmented (paraphrased) data through Gemini API. Since the original wording was avoided, a mix of the augmented and the original data was created.
+Decision: use 1/3 original and 2/3 augmented data.
+Note: train\_mixed, val\_mixed and test\_mixed are to be used for parser training/evaluation.
