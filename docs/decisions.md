@@ -244,3 +244,38 @@ Markos; 12/10/2026
 Created augmented (paraphrased) data through Gemini API. Since the original wording was avoided, a mix of the augmented and the original data was created.
 Decision: use 1/3 original and 2/3 augmented data.
 Note: train\_mixed, val\_mixed and test\_mixed are to be used for parser training/evaluation.
+
+Adelle; 12/10/2026 — replaces the "_mixed" note above (Markos, 12/10/2026)
+- Split files renamed back to train/val/test.jsonl (the frozen names used by B2, B3,
+  build_wording_test.py and evaluate.py). Contents unchanged. Do not rerun
+  merge_into_mixed_dataset.py, which would rename them again.
+- Paraphrases are checked by src/parser/synthetic_data/filter_paraphrases.py:
+  exact subject, correct date with year, correct time direction, no LLM comments, no
+  "Regarding the..." style. Train: 23,407 of 24,675 kept; val: 3,645 of 3,773.
+- Training uses data/processed/paraphrase_clean/train_plus_para.jsonl: ALL original
+  questions plus the clean paraphrases (48,082 rows), so "with vs without paraphrases"
+  compares train.jsonl against train_plus_para.jsonl.
+- Held-out wording variant uses train_plus_para_minus_regarding.jsonl (46,279 rows).
+- Checkpoints are chosen on the original val.jsonl. I feel like the official test should stay test.jsonl.
+- Rows in *_plus_para files repeat pair_ids: never use them as --gold in evaluate.py.
+
+Adelle; 12/10/2026
+Agreed on decision
+two training routes, both reported.
+- Route A (Adelle, branch parser-t5-original): train.jsonl, then train_plus_para.jsonl (originals + filtered paraphrases).
+- Route B (Markos, branch parser-t5-mixed): train_mixed.jsonl.
+- Same settings on both routes: T5-small, seed 42, same learning rate, epochs and decoding.
+- Every model is scored with evaluate.py on the SAME files: test.jsonl (original TRACE), test paraphrases, stress_set.jsonl, and the held-out wording test/control files.
+- Both routes go in the report. Comparing them shows the effect of training on real vs.
+  augmented data, and whether the model has learned Gemini's wording style.
+
+Adelle; 12/11/2026: 
+answer-checking rules
+- Full system: strict = exact match after cleaning (strict_answer_score in evaluate.py).
+  The timeline returns a bare entity, so exact equality is the fair strict rule.
+- B4 (chatbot): strict = the first sentence of the output starts with the answer (matches_target in
+  baseline.ipynb). A chatbot keeps writing after the answer, so exact equality would be unfair to it.
+  Both strict rules reject false matches that TRACE's rule accepts ("South Sudan" for Sudan,
+  "Nigeria" for Niger).
+- TRACE's lenient rule (trace_answer_score) is reported beside every strict number, for comparison
+  with the paper.
