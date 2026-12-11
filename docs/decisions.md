@@ -302,3 +302,20 @@ Checkpoint chosen by validation exact match. Validation: 99.92% exact (3,770 of 
 All 3 errors are María Ángela Holguín, written "Maríngela Holguín". Only ú (Raúl Castro) occurs in training, so the model has seen almost none of the swap codes. Oluṣẹgun Ọbasanjọ (21 test pairs, 1 stress question) uses 4 characters never seen in training and is at risk.
 Decision: keep the parser unchanged. In the pipeline, match each predicted subject to the closest subject the timeline knows, and report parser scores before and after matching. Decided on validation only, before any test run.
 Results table: B2, B3 and T5 run 1 now have their commit hashes (the commit the run was made from).
+
+Adelle; 12/11/2026: 
+characters T5 cannot read, new method (replaces "keep the parser unchanged" above)
+- Problem: on the original validation questions, every error of runs 1-3 was an accented subject
+  (run 1: 3, run 2: 22, run 3: 7). The "qxq" codes split into several pieces and almost never occur
+  in training (only ú, Raúl Castro), so the model did not learn to copy them: run 2 wrote
+  "Kōichirq4q Genba" and looped on "Holguíngela", which also broke the relation and date.
+- New method (notebook section 5b): each of the 9 missing characters is replaced by its plain letter
+  in questions and note cards ("Kōichirō Genba" -> "Koichiro Genba"). After prediction, the subject
+  is looked up in a table of the known subjects in plain letters and the real name is put back.
+  The table comes from the subject names in the event chains. No two of the 264 subjects become
+  the same plain name, so the way back is exact. Both tables are saved with each checkpoint
+  (char_map.json, subject_restore.json).
+- Found on validation only; no test set has been run.
+- All runs are redone with the new method so they stay comparable. New run names end in "_fold";
+  the files of the earlier runs are kept for the record.
+- Subject matching in the pipeline (Step 7) stays as an extra safety net.
