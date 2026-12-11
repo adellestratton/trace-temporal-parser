@@ -1,0 +1,302 @@
+{
+  "gold": "data/processed/paraphrase_clean/val_para_clean.jsonl",
+  "pred": "results/preds/t5small_plus_para_lr0.0003_bs16_ep5_val_para_greedy.jsonl",
+  "overall": {
+    "n": 3645,
+    "exact": 0.974485596707819,
+    "type": 0.998079561042524,
+    "subject": 0.9920438957475994,
+    "relation": 0.980246913580247,
+    "date": 0.998079561042524,
+    "invalid": 0.0019204389574759562
+  },
+  "breakdowns": {
+    "query_type": {
+      "fact_at_date": {
+        "n": 2060,
+        "exact": 0.9796116504854369,
+        "type": 0.9980582524271845,
+        "subject": 0.9951456310679612,
+        "relation": 0.9825242718446602,
+        "date": 0.9980582524271845,
+        "invalid": 0.001941747572815511
+      },
+      "next_after": {
+        "n": 1061,
+        "exact": 0.9670122525918945,
+        "type": 0.998114985862394,
+        "subject": 0.9896324222431668,
+        "relation": 0.9754948162111216,
+        "date": 0.998114985862394,
+        "invalid": 0.0018850141376060003
+      },
+      "previous_before": {
+        "n": 524,
+        "exact": 0.9694656488549618,
+        "type": 0.9980916030534351,
+        "subject": 0.9847328244274809,
+        "relation": 0.9809160305343512,
+        "date": 0.9980916030534351,
+        "invalid": 0.001908396946564861
+      }
+    },
+    "case_type": {
+      "Hard": {
+        "n": 176,
+        "exact": 0.9715909090909091,
+        "type": 1.0,
+        "subject": 0.9943181818181818,
+        "relation": 0.9772727272727273,
+        "date": 1.0,
+        "invalid": 0.0
+      },
+      "Soft": {
+        "n": 3469,
+        "exact": 0.9746324589218796,
+        "type": 0.9979821274142404,
+        "subject": 0.9919285096569617,
+        "relation": 0.9803978091669069,
+        "date": 0.9979821274142404,
+        "invalid": 0.0020178725857595836
+      }
+    },
+    "metric": {
+      "future_locality": {
+        "n": 530,
+        "exact": 0.9867924528301887,
+        "type": 0.9981132075471698,
+        "subject": 0.9962264150943396,
+        "relation": 0.9886792452830189,
+        "date": 0.9981132075471698,
+        "invalid": 0.0018867924528301883
+      },
+      "generality": {
+        "n": 470,
+        "exact": 0.9595744680851064,
+        "type": 0.997872340425532,
+        "subject": 0.9936170212765958,
+        "relation": 0.9638297872340426,
+        "date": 0.997872340425532,
+        "invalid": 0.0021276595744680327
+      },
+      "history_locality": {
+        "n": 530,
+        "exact": 0.9867924528301887,
+        "type": 0.9981132075471698,
+        "subject": 0.9943396226415094,
+        "relation": 0.9905660377358491,
+        "date": 0.9981132075471698,
+        "invalid": 0.0018867924528301883
+      },
+      "reliability": {
+        "n": 530,
+        "exact": 0.9830188679245283,
+        "type": 0.9981132075471698,
+        "subject": 0.9962264150943396,
+        "relation": 0.9849056603773585,
+        "date": 0.9981132075471698,
+        "invalid": 0.0018867924528301883
+      },
+      "temporal_hop_backward": {
+        "n": 524,
+        "exact": 0.9694656488549618,
+        "type": 0.9980916030534351,
+        "subject": 0.9847328244274809,
+        "relation": 0.9809160305343512,
+        "date": 0.9980916030534351,
+        "invalid": 0.001908396946564861
+      },
+      "temporal_hop_forward": {
+        "n": 530,
+        "exact": 0.9584905660377359,
+        "type": 0.9981132075471698,
+        "subject": 0.9811320754716981,
+        "relation": 0.9754716981132076,
+        "date": 0.9981132075471698,
+        "invalid": 0.0018867924528301883
+      },
+      "temporal_reasoning": {
+        "n": 531,
+        "exact": 0.975517890772128,
+        "type": 0.9981167608286252,
+        "subject": 0.9981167608286252,
+        "relation": 0.975517890772128,
+        "date": 0.9981167608286252,
+        "invalid": 0.0018832391713747842
+      }
+    },
+    "relation": {
+      "Consult": {
+        "n": 7,
+        "exact": 0.0,
+        "type": 0.0,
+        "subject": 0.0,
+        "relation": 0.0,
+        "date": 0.0,
+        "invalid": 1.0
+      },
+      "Cooperate_economically": {
+        "n": 104,
+        "exact": 0.9903846153846154,
+        "type": 1.0,
+        "subject": 0.9903846153846154,
+        "relation": 1.0,
+        "date": 1.0,
+        "invalid": 0.0
+      },
+      "Criticize_or_denounce": {
+        "n": 18,
+        "exact": 1.0,
+        "type": 1.0,
+        "subject": 1.0,
+        "relation": 1.0,
+        "date": 1.0,
+        "invalid": 0.0
+      },
+      "Discuss_by_telephone": {
+        "n": 14,
+        "exact": 1.0,
+        "type": 1.0,
+        "subject": 1.0,
+        "relation": 1.0,
+        "date": 1.0,
+        "invalid": 0.0
+      },
+      "Engage_in_diplomatic_cooperation": {
+        "n": 163,
+        "exact": 0.9815950920245399,
+        "type": 1.0,
+        "subject": 0.9877300613496932,
+        "relation": 0.9938650306748467,
+        "date": 1.0,
+        "invalid": 0.0
+      },
+      "Engage_in_negotiation": {
+        "n": 88,
+        "exact": 0.6590909090909091,
+        "type": 1.0,
+        "subject": 1.0,
+        "relation": 0.6590909090909091,
+        "date": 1.0,
+        "invalid": 0.0
+      },
+      "Express_intent_to_cooperate_economically": {
+        "n": 7,
+        "exact": 1.0,
+        "type": 1.0,
+        "subject": 1.0,
+        "relation": 1.0,
+        "date": 1.0,
+        "invalid": 0.0
+      },
+      "Express_intent_to_engage_in_diplomatic_cooperation_(such_as_policy_support)": {
+        "n": 231,
+        "exact": 0.8961038961038961,
+        "type": 1.0,
+        "subject": 0.9956709956709957,
+        "relation": 0.8961038961038961,
+        "date": 1.0,
+        "invalid": 0.0
+      },
+      "Express_intent_to_meet_or_negotiate": {
+        "n": 461,
+        "exact": 0.9783080260303688,
+        "type": 1.0,
+        "subject": 0.9956616052060737,
+        "relation": 0.982646420824295,
+        "date": 1.0,
+        "invalid": 0.0
+      },
+      "Impose_state_of_emergency_or_martial_law": {
+        "n": 44,
+        "exact": 1.0,
+        "type": 1.0,
+        "subject": 1.0,
+        "relation": 1.0,
+        "date": 1.0,
+        "invalid": 0.0
+      },
+      "Make_a_visit": {
+        "n": 559,
+        "exact": 0.9946332737030411,
+        "type": 1.0,
+        "subject": 0.9946332737030411,
+        "relation": 1.0,
+        "date": 1.0,
+        "invalid": 0.0
+      },
+      "Make_an_appeal_or_request": {
+        "n": 7,
+        "exact": 1.0,
+        "type": 1.0,
+        "subject": 1.0,
+        "relation": 1.0,
+        "date": 1.0,
+        "invalid": 0.0
+      },
+      "Make_optimistic_comment": {
+        "n": 7,
+        "exact": 1.0,
+        "type": 1.0,
+        "subject": 1.0,
+        "relation": 1.0,
+        "date": 1.0,
+        "invalid": 0.0
+      },
+      "Make_statement": {
+        "n": 1493,
+        "exact": 0.9912926992632284,
+        "type": 1.0,
+        "subject": 0.9912926992632284,
+        "relation": 1.0,
+        "date": 1.0,
+        "invalid": 0.0
+      },
+      "Praise_or_endorse": {
+        "n": 84,
+        "exact": 1.0,
+        "type": 1.0,
+        "subject": 1.0,
+        "relation": 1.0,
+        "date": 1.0,
+        "invalid": 0.0
+      },
+      "Reduce_or_break_diplomatic_relations": {
+        "n": 7,
+        "exact": 0.8571428571428571,
+        "type": 1.0,
+        "subject": 1.0,
+        "relation": 0.8571428571428571,
+        "date": 1.0,
+        "invalid": 0.0
+      },
+      "Use_conventional_military_force": {
+        "n": 235,
+        "exact": 0.9957446808510638,
+        "type": 1.0,
+        "subject": 1.0,
+        "relation": 0.9957446808510638,
+        "date": 1.0,
+        "invalid": 0.0
+      },
+      "Use_unconventional_violence": {
+        "n": 116,
+        "exact": 1.0,
+        "type": 1.0,
+        "subject": 1.0,
+        "relation": 1.0,
+        "date": 1.0,
+        "invalid": 0.0
+      }
+    }
+  },
+  "error_types": {
+    "malformed": 7,
+    "wrong_type": 0,
+    "wrong_subject": 22,
+    "wrong_relation": 65,
+    "wrong_date": 0
+  },
+  "missing_predictions": 0,
+  "extra_predictions": 0
+}
