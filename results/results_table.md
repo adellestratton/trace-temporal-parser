@@ -77,11 +77,11 @@ model answers correctly without the UPDATE.
 | Future-locality (date after the edit) | 4.20% | 14.40% | 53.20% | 42.60% match neither the correct nor the bled answer | `6c99025` |
 | History-locality (date before the edit) | 5.40% | 14.20% | 54.40% | 40.20% match neither the correct nor the bled answer | `6c99025` |
 
-### 4c. All 500 questions (TRACE's lenient rule, same predictions rescored)
+### 4c. All 500 questions (TRACE's lenient rule, rerun notebook, score with TRACE's rule)
 
 | Run | With UPDATE | Without UPDATE (control) | Bleeding rate | Notes | Commit |
 |---|---|---|---|---|---|
-| Future-locality (date after the edit) | | | | To fill: rescore the saved predictions | |
-| History-locality (date before the edit) | | | | To fill: rescore the saved predictions | |
+| Future-locality (date after the edit) | | | | To fill: rerun notebook, score with TRACE's rule | |
+| History-locality (date before the edit) | | | | To fill: rerun notebook, score with TRACE's rule | |
 
 TRACE edits the model's weights, while B4 puts the edit in the prompt, so B4's numbers are not directly comparable with the paper's.

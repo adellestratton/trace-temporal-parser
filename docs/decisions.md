@@ -285,7 +285,7 @@ understanding B4
   facts Llama-3.2-3B answered correctly under its own "appears anywhere" rule
   (tke_benchmark/knowledge_prober.py), so the strict rule rejects many answers TRACE counted as known.
   B4's setup also differs slightly from TRACE's probe (trailing space removed; generation stops at the
-  first period, up to 12 new tokens vs. TRACE's 10). Rescoring the saved predictions with TRACE's rule
+  first period, up to 12 new tokens vs. TRACE's 10). Scoring the predictions with TRACE's rule
   (results table 4c) will show how much the rule itself explains.
 - B4 headline: among facts the model answers correctly WITHOUT the UPDATE line (strict rule), the share
   still correct and the share that bled after the UPDATE (results table 4a: 72 and 71 facts). The overall
