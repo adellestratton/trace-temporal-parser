@@ -3743,10 +3743,10 @@
 {"pair_id": 34864, "prediction": "type: next_after | subject: Mehr News Agency | relation: Make statement | date: 2009-10-28"}
 {"pair_id": 34865, "prediction": "type: next_after | subject: Mehr News Agency | relation: Make statement | date: 2011-02-26"}
 {"pair_id": 34866, "prediction": "type: previous_before | subject: Mehr News Agency | relation: Make statement | date: 2011-02-26"}
-{"pair_id": 34923, "prediction": "type: fact_at_date | subject: Maríngela Holguín | relation: Consult | date: 2010-08-26"}
+{"pair_id": 34923, "prediction": "type: fact_at_date | subject: María Ángela Holguín | relation: Consult | date: 2010-08-26"}
 {"pair_id": 34924, "prediction": "type: fact_at_date | subject: María Ángela Holguín | relation: Consult | date: 2010-08-26"}
-{"pair_id": 34925, "prediction": "type: fact_at_date | subject: Maríngela Holguín | relation: Consult | date: 2010-08-09"}
-{"pair_id": 34926, "prediction": "type: fact_at_date | subject: Maríngela Holguín | relation: Consult | date: 2015-08-26"}
+{"pair_id": 34925, "prediction": "type: fact_at_date | subject: María Ángela Holguín | relation: Consult | date: 2010-08-09"}
+{"pair_id": 34926, "prediction": "type: fact_at_date | subject: María Ángela Holguín | relation: Consult | date: 2015-08-26"}
 {"pair_id": 34927, "prediction": "type: next_after | subject: María Ángela Holguín | relation: Consult | date: 2010-08-09"}
 {"pair_id": 34928, "prediction": "type: next_after | subject: María Ángela Holguín | relation: Consult | date: 2010-08-26"}
 {"pair_id": 34929, "prediction": "type: previous_before | subject: María Ángela Holguín | relation: Consult | date: 2010-08-26"}

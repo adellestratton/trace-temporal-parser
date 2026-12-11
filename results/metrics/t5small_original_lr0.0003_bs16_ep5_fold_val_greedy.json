@@ -1,11 +1,11 @@
 {
   "gold": "data/processed/val.jsonl",
-  "pred": "results/preds/t5small_original_lr0.0003_bs16_ep5_val_beam4.jsonl",
+  "pred": "results/preds/t5small_original_lr0.0003_bs16_ep5_fold_val_greedy.jsonl",
   "overall": {
     "n": 3773,
-    "exact": 0.9992048767558972,
+    "exact": 1.0,
     "type": 1.0,
-    "subject": 0.9992048767558972,
+    "subject": 1.0,
     "relation": 1.0,
     "date": 1.0,
     "invalid": 0.0
@@ -14,9 +14,9 @@
     "query_type": {
       "fact_at_date": {
         "n": 2156,
-        "exact": 0.99860853432282,
+        "exact": 1.0,
         "type": 1.0,
-        "subject": 0.99860853432282,
+        "subject": 1.0,
         "relation": 1.0,
         "date": 1.0,
         "invalid": 0.0
@@ -52,9 +52,9 @@
       },
       "Soft": {
         "n": 3591,
-        "exact": 0.9991645781119465,
+        "exact": 1.0,
         "type": 1.0,
-        "subject": 0.9991645781119465,
+        "subject": 1.0,
         "relation": 1.0,
         "date": 1.0,
         "invalid": 0.0
@@ -63,9 +63,9 @@
     "metric": {
       "future_locality": {
         "n": 539,
-        "exact": 0.9981447124304267,
+        "exact": 1.0,
         "type": 1.0,
-        "subject": 0.9981447124304267,
+        "subject": 1.0,
         "relation": 1.0,
         "date": 1.0,
         "invalid": 0.0
@@ -81,18 +81,18 @@
       },
       "history_locality": {
         "n": 539,
-        "exact": 0.9981447124304267,
+        "exact": 1.0,
         "type": 1.0,
-        "subject": 0.9981447124304267,
+        "subject": 1.0,
         "relation": 1.0,
         "date": 1.0,
         "invalid": 0.0
       },
       "reliability": {
         "n": 539,
-        "exact": 0.9981447124304267,
+        "exact": 1.0,
         "type": 1.0,
-        "subject": 0.9981447124304267,
+        "subject": 1.0,
         "relation": 1.0,
         "date": 1.0,
         "invalid": 0.0
@@ -128,9 +128,9 @@
     "relation": {
       "Consult": {
         "n": 7,
-        "exact": 0.5714285714285714,
+        "exact": 1.0,
         "type": 1.0,
-        "subject": 0.5714285714285714,
+        "subject": 1.0,
         "relation": 1.0,
         "date": 1.0,
         "invalid": 0.0
@@ -293,7 +293,7 @@
   "error_types": {
     "malformed": 0,
     "wrong_type": 0,
-    "wrong_subject": 3,
+    "wrong_subject": 0,
     "wrong_relation": 0,
     "wrong_date": 0
   },
