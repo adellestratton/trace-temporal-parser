@@ -291,3 +291,14 @@ understanding B4
   still correct and the share that bled after the UPDATE (results table 4a: 72 and 71 facts). The overall
   numbers on all 500 questions are reported too (4b). These samples are small (95% margin about ±6-11
   points); more rows would make them firmer.
+
+T5 run 1 (ROUTE = original)
+
+Run name: t5small_original_lr0.0003_bs16_ep5. Code and data from commit 39521cf (the split files are unchanged since). Notebook: notebooks/02_train_t5_parser-2.ipynb. 
+Settings: google-t5/t5-small, learning rate 3e-4, batch size 16, 5 epochs, warm-up 5%, weight decay 0.01, seed 42, prefix "parse temporal query: ", maximum lengths 82 (question) and 59 (note card), nothing cut off. These are the shared settings for every route; Route B changes only ROUTE.
+Tokenizer: 9 characters are missing from T5's vocabulary (Á í ï ú ō ṣ ẹ Ọ ọ). Before tokenizing they are swapped for codes qxq0q ... qxq8q, and swapped back after generating. All 264 subjects and all note cards come back unchanged.
+Overfit check on 50 training pairs: 100% exact match, so the training code works.
+Checkpoint chosen by validation exact match. Validation: 99.92% exact (3,770 of 3,773) with both beam 4 and greedy; type, relation and date 100%. Best epoch 1; epochs 2-5 scored 98.89-98.99% while the training loss kept falling (overfitting), so the epoch-1 checkpoint is kept.
+All 3 errors are María Ángela Holguín, written "Maríngela Holguín". Only ú (Raúl Castro) occurs in training, so the model has seen almost none of the swap codes. Oluṣẹgun Ọbasanjọ (21 test pairs, 1 stress question) uses 4 characters never seen in training and is at risk.
+Decision: keep the parser unchanged. In the pipeline, match each predicted subject to the closest subject the timeline knows, and report parser scores before and after matching. Decided on validation only, before any test run.
+Results table: B2, B3 and T5 run 1 now have their commit hashes (the commit the run was made from).
