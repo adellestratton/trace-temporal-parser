@@ -255,7 +255,7 @@ Adelle; 12/10/2026 — replaces the "_mixed" note above (Markos, 12/10/2026)
 - Training uses data/processed/paraphrase_clean/train_plus_para.jsonl: ALL original
   questions plus the clean paraphrases (48,082 rows), so "with vs without paraphrases"
   compares train.jsonl against train_plus_para.jsonl.
-- Held-out wording variant uses train_plus_para_minus_regarding.jsonl (46,279 rows).
+- Held-out wording variant uses train_plus_para_minus_regarding.jsonl (46,274 rows).
 - Checkpoints are chosen on the original val.jsonl. I feel like the official test should stay test.jsonl.
 - Rows in *_plus_para files repeat pair_ids: never use them as --gold in evaluate.py.
 
