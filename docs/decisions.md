@@ -279,3 +279,15 @@ answer-checking rules
   "Nigeria" for Niger).
 - TRACE's lenient rule (trace_answer_score) is reported beside every strict number, for comparison
   with the paper.
+
+understanding B4
+- Why the B4 control is low (14.4% future, 14.2% history, strict rule): TRACE built its chains only from
+  facts Llama-3.2-3B answered correctly under its own "appears anywhere" rule
+  (tke_benchmark/knowledge_prober.py), so the strict rule rejects many answers TRACE counted as known.
+  B4's setup also differs slightly from TRACE's probe (trailing space removed; generation stops at the
+  first period, up to 12 new tokens vs. TRACE's 10). Rescoring the saved predictions with TRACE's rule
+  (results table 4c) will show how much the rule itself explains.
+- B4 headline: among facts the model answers correctly WITHOUT the UPDATE line (strict rule), the share
+  still correct and the share that bled after the UPDATE (results table 4a: 72 and 71 facts). The overall
+  numbers on all 500 questions are reported too (4b). These samples are small (95% margin about ±6-11
+  points); more rows would make them firmer.

@@ -44,10 +44,44 @@ prompts from test chains; **Control** = 651 prompts from the same chains in the 
 
 ## 4. B4: plain LLM with the edit in the prompt (Markos)
 
-Accuracy uses TRACE's lenient containment rule. Bleeding rate = share of answers that contain the
-made-up object.
+Llama-3.2-3B-Instruct answers TRACE's locality questions directly, with the edit pasted in front as an
+`UPDATE:` line. The right answer never changes (the question is about a different date than the edit),
+so answering with the made-up object is **bleeding**. 500 questions per run, sampled (seed 42) from
+test-chain instances only (`src/baseline/build_*_bleed_dataset.py`).
+
+**Answer rules** (see decisions.md, 11 Dec):
+- **Strict (headline):** the first sentence of the output starts with the answer (`matches_target` in
+  `notebooks/baseline.ipynb`). Rejects false matches such as "South Sudan" for Sudan.
+- **TRACE (for comparison with the paper):** the answer appears anywhere in the output, after
+  lowercasing and removing punctuation (`trace_answer_score` in `src/parser/evaluate.py`).
+
+**Control** = the same questions without the UPDATE line. TRACE built its chains only from facts this
+model answered correctly under its own "appears anywhere" rule (`tke_benchmark/knowledge_prober.py`),
+so the control should be close to 100% under that rule. The strict control is much lower. We expect
+the stricter rule explains most of this (4c will show how much). B4's setup also differs slightly from
+TRACE's probe: the prompt's trailing space is removed, and generation stops at the first period with up
+to 12 new tokens (TRACE: 10). Because of the low strict control, the headline (4a) only uses facts the
+model answers correctly without the UPDATE.
+
+### 4a. Headline: facts the model answers correctly without the UPDATE (strict rule)
+
+| Run | Initially correct facts | Still correct after UPDATE | Bled after UPDATE | Notes | Commit |
+|---|---|---|---|---|---|
+| Future-locality (date after the edit) | 72 of 500 | 6.94% (5/72) | 55.56% (40/72) | Small sample: 95% margin about ±6 pts (still correct), ±11 pts (bled) | `6c99025` |
+| History-locality (date before the edit) | 71 of 500 | 11.27% (8/71) | 57.75% (41/71) | Small sample: 95% margin about ±7 pts (still correct), ±11 pts (bled) | `6c99025` |
+
+### 4b. All 500 questions (strict rule)
 
 | Run | With UPDATE | Without UPDATE (control) | Bleeding rate | Notes | Commit |
 |---|---|---|---|---|---|
-| Future-locality (date after the edit) | 4.20% | 14.40% | 53.20% | 42.60% contain neither correct nor bled answer | `6c99025` |
-| History-locality (date before the edit) | 5.40% | 14.20% | 54.40% | 40.20% contain neither correct nor bled answer | `6c99025` |
+| Future-locality (date after the edit) | 4.20% | 14.40% | 53.20% | 42.60% match neither the correct nor the bled answer | `6c99025` |
+| History-locality (date before the edit) | 5.40% | 14.20% | 54.40% | 40.20% match neither the correct nor the bled answer | `6c99025` |
+
+### 4c. All 500 questions (TRACE's lenient rule, same predictions rescored)
+
+| Run | With UPDATE | Without UPDATE (control) | Bleeding rate | Notes | Commit |
+|---|---|---|---|---|---|
+| Future-locality (date after the edit) | | | | To fill: rescore the saved predictions | |
+| History-locality (date before the edit) | | | | To fill: rescore the saved predictions | |
+
+TRACE edits the model's weights, while B4 puts the edit in the prompt, so B4's numbers are not directly comparable with the paper's.
