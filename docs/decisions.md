@@ -350,3 +350,11 @@ run 1 on paraphrased validation, and run 3
 
 Adelle; 12/13/2026: 
 run 3 on paraphrased validation (10b): 2.33% (run 1: 4.69%, run 2: 98.30%). Re-runs of runs 1 and 3 from scratch reproduced training loss and predictions exactly (seed 42).
+
+Adelle; 12/13/2026: 
+run 4 (heldout_plus_para)
+- Picks its epoch on the average of val_minus_regarding.jsonl and val_para_clean.jsonl, like the other
+  paraphrase routes (Option B); this corrects the earlier note that it picks on val_minus_regarding.jsonl
+  alone. val_para_clean.jsonl holds no "Regarding the..." question, so the held-out wording test stays clean.
+- Result: 100.00% on val_minus_regarding.jsonl; 98.44% on val_para_clean.jsonl (best epoch 5).
+  Paraphrases make up for the missing style (run 3 without them: 2.33%).
