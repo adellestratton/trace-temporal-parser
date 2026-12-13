@@ -128,7 +128,7 @@
 {"pair_id": 9482, "prediction": "type: next_after | subject: Majid Takht Ravanchi | relation: Make statement | date: 2015-09-03"}
 {"pair_id": 28885, "prediction": "type: fact_at_date | subject: Business (South Korea) | relation: Cooperate economically | date: 2011-02-19"}
 {"pair_id": 20846, "prediction": "type: fact_at_date | subject: Mulatu Teshome | relation: Make statement | date: 2014-10-07"}
-{"pair_id": 18489, "prediction": "type: fact_at_date | subject: Oman | relation: Engage in diplomatic cooperation | date: 2014-01-29"}
+{"pair_id": 18489, "prediction": "type: fact_at_date | subject: Oman | relation: Cooperate economically | date: 2014-01-29"}
 {"pair_id": 11048, "prediction": "type: fact_at_date | subject: Thailand | relation: Use conventional military force | date: 2011-02-04"}
 {"pair_id": 10961, "prediction": "type: previous_before | subject: Thailand | relation: Use conventional military force | date: 2011-02-14"}
 {"pair_id": 4562, "prediction": "type: next_after | subject: Wen Jiabao | relation: Make a visit | date: 2008-03-08"}
@@ -138,7 +138,7 @@
 {"pair_id": 23909, "prediction": "type: next_after | subject: Citizen (Thailand) | relation: Use unconventional violence | date: 2010-11-08"}
 {"pair_id": 29087, "prediction": "type: fact_at_date | subject: Cabinet / Council of Ministers / Advisors (Thailand) | relation: Impose state of emergency or martial law | date: 2005-07-20"}
 {"pair_id": 25798, "prediction": "type: fact_at_date | subject: Yasuo Fukuda | relation: Make statement | date: 2008-06-24"}
-{"pair_id": 15131, "prediction": "type: next_after | subject: Vietnam | relation: Express intent to engage in diplomatic cooperation (such as policy support) | date: 2008-06-02"}
+{"pair_id": 15131, "prediction": "type: next_after | subject: Vietnam | relation: Express intent to cooperate | date: 2008-06-02"}
 {"pair_id": 23912, "prediction": "type: fact_at_date | subject: Citizen (Thailand) | relation: Use unconventional violence | date: 2014-03-16"}
 {"pair_id": 25823, "prediction": "type: fact_at_date | subject: Yasuo Fukuda | relation: Make statement | date: 2008-05-12"}
 {"pair_id": 4578, "prediction": "type: fact_at_date | subject: Wen Jiabao | relation: Make a visit | date: 2008-06-24"}
@@ -191,7 +191,7 @@
 {"pair_id": 11226, "prediction": "type: next_after | subject: Behrouz Kamalvandi | relation: Make statement | date: 2014-11-09"}
 {"pair_id": 11142, "prediction": "type: next_after | subject: Behrouz Kamalvandi | relation: Make statement | date: 2014-09-10"}
 {"pair_id": 11120, "prediction": "type: next_after | subject: Behrouz Kamalvandi | relation: Make statement | date: 2014-05-05"}
-{"pair_id": 4960, "prediction": "type: next_after | subject: Javier Solana | relation: Express intent to meet or negotiate | date: 2005-05-18"}
+{"pair_id": 4960, "prediction": "type: next_after | subject: Javier Solana | relation: Engage in negotiation | date: 2005-05-18"}
 {"pair_id": 9507, "prediction": "type: fact_at_date | subject: Majid Takht Ravanchi | relation: Make statement | date: 2014-05-13"}
 {"pair_id": 32391, "prediction": "type: fact_at_date | subject: Farm Worker (Taiwan) | relation: Cooperate economically | date: 2006-04-20"}
 {"pair_id": 30656, "prediction": "type: fact_at_date | subject: Laos | relation: Express intent to engage in diplomatic cooperation (such as policy support) | date: 2010-03-20"}
@@ -201,12 +201,12 @@
 {"pair_id": 30049, "prediction": "type: next_after | subject: Ma Ying Jeou | relation: Cooperate economically | date: 2009-05-18"}
 {"pair_id": 10977, "prediction": "type: fact_at_date | subject: Thailand | relation: Use conventional military force | date: 2010-06-15"}
 {"pair_id": 30058, "prediction": "type: fact_at_date | subject: Ma Ying Jeou | relation: Cooperate economically | date: 2009-05-19"}
-{"pair_id": 34928, "prediction": "type: next_after | subject: María Ángela Holguíngela Holguíngela Holguíngela Holguqxq"}
+{"pair_id": 34928, "prediction": "type: next_after | subject: María Ángela Holguín | relation: Consult | date: 2010-08-26"}
 {"pair_id": 11257, "prediction": "type: fact_at_date | subject: Behrouz Kamalvandi | relation: Make statement | date: 2014-02-22"}
 {"pair_id": 4927, "prediction": "type: previous_before | subject: Javier Solana | relation: Express intent to meet or negotiate | date: 2008-06-07"}
 {"pair_id": 14168, "prediction": "type: fact_at_date | subject: Mahmoud Ahmadinejad | relation: Make a visit | date: 2008-06-26"}
 {"pair_id": 9485, "prediction": "type: fact_at_date | subject: Majid Takht Ravanchi | relation: Make statement | date: 2015-01-29"}
-{"pair_id": 23917, "prediction": "type: next_after | subject: Citizen (Thailand) | relation: Use unconventional violence | date: 2014-03-16"}
+{"pair_id": 23917, "prediction": "type: next_after | subject: Citizen (Thailand) | relation: fight with artillery and tanks | date: 2014-03-16"}
 {"pair_id": 11163, "prediction": "type: next_after | subject: Behrouz Kamalvandi | relation: Make statement | date: 2014-01-23"}
 {"pair_id": 20343, "prediction": "type: fact_at_date | subject: Vietnam | relation: Express intent to meet or negotiate | date: 2005-08-03"}
 {"pair_id": 23935, "prediction": "type: fact_at_date | subject: Citizen (Thailand) | relation: Use unconventional violence | date: 2012-05-04"}
@@ -258,7 +258,7 @@
 {"pair_id": 13132, "prediction": "type: fact_at_date | subject: Wen Jiabao | relation: Make statement | date: 2008-01-18"}
 {"pair_id": 25789, "prediction": "type: fact_at_date | subject: Yasuo Fukuda | relation: Make statement | date: 2008-06-30"}
 {"pair_id": 30034, "prediction": "type: next_after | subject: Ma Ying Jeou | relation: Cooperate economically | date: 2008-04-08"}
-{"pair_id": 34924, "prediction": "type: fact_at_date | subject: Maríngela Holguíngela Holguíngela Holguíngela Holguíngela"}
+{"pair_id": 34924, "prediction": "type: fact_at_date | subject: María Ángela Holguín | relation: Consult | date: 2010-08-26"}
 {"pair_id": 10911, "prediction": "type: next_after | subject: Thailand | relation: Use conventional military force | date: 2009-04-06"}
 {"pair_id": 3384, "prediction": "type: fact_at_date | subject: Yoshihiko Noda | relation: Make statement | date: 2012-08-09"}
 {"pair_id": 23944, "prediction": "type: next_after | subject: Citizen (Thailand) | relation: Use unconventional violence | date: 2012-11-21"}
@@ -279,7 +279,7 @@
 {"pair_id": 30842, "prediction": "type: fact_at_date | subject: France | relation: Make a visit | date: 2008-05-15"}
 {"pair_id": 4504, "prediction": "type: fact_at_date | subject: Wen Jiabao | relation: Make a visit | date: 2007-07-14"}
 {"pair_id": 4974, "prediction": "type: next_after | subject: Javier Solana | relation: Express intent to meet or negotiate | date: 2007-11-22"}
-{"pair_id": 27435, "prediction": "type: fact_at_date | subject: Straits Exchange Foundation | relation: Engage in negotiation | date: 2008-04-24"}
+{"pair_id": 27435, "prediction": "type: fact_at_date | subject: Straits Exchange Foundation | relation: Consult | date: 2008-04-24"}
 {"pair_id": 3309, "prediction": "type: next_after | subject: Yoshihiko Noda | relation: Make statement | date: 2011-10-14"}
 {"pair_id": 25803, "prediction": "type: fact_at_date | subject: Yasuo Fukuda | relation: Make statement | date: 2008-06-01"}
 {"pair_id": 29065, "prediction": "type: fact_at_date | subject: Cabinet / Council of Ministers / Advisors (Thailand) | relation: Impose state of emergency or martial law | date: 2011-01-19"}
@@ -337,9 +337,9 @@
 {"pair_id": 3236, "prediction": "type: fact_at_date | subject: Yoshihiko Noda | relation: Make statement | date: 2011-08-05"}
 {"pair_id": 11061, "prediction": "type: fact_at_date | subject: Thailand | relation: Use conventional military force | date: 2011-02-24"}
 {"pair_id": 4216, "prediction": "type: fact_at_date | subject: Haider Al-Abadi | relation: Make statement | date: 2015-08-09"}
-{"pair_id": 15006, "prediction": "type: next_after | subject: Vietnam | relation: Engage in diplomatic cooperation | date: 2014-08-11"}
+{"pair_id": 15006, "prediction": "type: next_after | subject: Vietnam | relation: Express intent to engage in diplomatic cooperation (such as policy support) | date: 2014-08-11"}
 {"pair_id": 20834, "prediction": "type: fact_at_date | subject: Mulatu Teshome | relation: Make statement | date: 2014-07-10"}
-{"pair_id": 15177, "prediction": "type: fact_at_date | subject: Vietnam | relation: Engage in diplomatic cooperation | date: 2008-08-30"}
+{"pair_id": 15177, "prediction": "type: fact_at_date | subject: Vietnam | relation: Express intent to engage in diplomatic cooperation (such as policy support) | date: 2008-08-30"}
 {"pair_id": 34152, "prediction": "type: previous_before | subject: Federica Mogherini | relation: Express intent to meet or negotiate | date: 2015-07-27"}
 {"pair_id": 4312, "prediction": "type: fact_at_date | subject: Haider Al-Abadi | relation: Make statement | date: 2015-04-16"}
 {"pair_id": 4888, "prediction": "type: fact_at_date | subject: Javier Solana | relation: Express intent to meet or negotiate | date: 2006-09-19"}
@@ -389,7 +389,7 @@
 {"pair_id": 4846, "prediction": "type: fact_at_date | subject: Javier Solana | relation: Express intent to meet or negotiate | date: 2007-10-17"}
 {"pair_id": 21961, "prediction": "type: fact_at_date | subject: Shigeru Ishiba | relation: Make statement | date: 2013-07-23"}
 {"pair_id": 13111, "prediction": "type: fact_at_date | subject: Wen Jiabao | relation: Make statement | date: 2008-04-15"}
-{"pair_id": 33562, "prediction": "type: next_after | subject: Military (Bolivia) | relation: Use conventional military force | date: 2006-12-11"}
+{"pair_id": 33562, "prediction": "type: next_after | subject: Military (Bolivia) | relation: Demonstrate military or police power | date: 2006-12-11"}
 {"pair_id": 14235, "prediction": "type: next_after | subject: Mahmoud Ahmadinejad | relation: Make a visit | date: 2008-09-02"}
 {"pair_id": 9483, "prediction": "type: next_after | subject: Majid Takht Ravanchi | relation: Make statement | date: 2015-11-10"}
 {"pair_id": 9407, "prediction": "type: previous_before | subject: Majid Takht Ravanchi | relation: Make statement | date: 2014-06-17"}
@@ -452,7 +452,7 @@
 {"pair_id": 4308, "prediction": "type: fact_at_date | subject: Haider Al-Abadi | relation: Make statement | date: 2015-01-29"}
 {"pair_id": 4146, "prediction": "type: fact_at_date | subject: Haider Al-Abadi | relation: Make statement | date: 2014-10-16"}
 {"pair_id": 20371, "prediction": "type: fact_at_date | subject: Vietnam | relation: Express intent to meet or negotiate | date: 2011-10-26"}
-{"pair_id": 33563, "prediction": "type: next_after | subject: Military (Bolivia) | relation: Mobilize or increase armed forces | date: 2007-01-12"}
+{"pair_id": 33563, "prediction": "type: next_after | subject: Military (Bolivia) | relation: Demonstrate military or police power | date: 2007-01-12"}
 {"pair_id": 28863, "prediction": "type: fact_at_date | subject: Business (South Korea) | relation: Cooperate economically | date: 2006-08-22"}
 {"pair_id": 11093, "prediction": "type: next_after | subject: Thailand | relation: Use conventional military force | date: 2010-01-26"}
 {"pair_id": 18476, "prediction": "type: fact_at_date | subject: Oman | relation: Engage in diplomatic cooperation | date: 2011-10-20"}
@@ -489,7 +489,7 @@
 {"pair_id": 14304, "prediction": "type: fact_at_date | subject: Mahmoud Ahmadinejad | relation: Make a visit | date: 2006-08-26"}
 {"pair_id": 4829, "prediction": "type: previous_before | subject: Javier Solana | relation: Express intent to meet or negotiate | date: 2006-04-10"}
 {"pair_id": 3422, "prediction": "type: previous_before | subject: Yoshihiko Noda | relation: Make statement | date: 2012-03-05"}
-{"pair_id": 24759, "prediction": "type: fact_at_date | subject: Paochinda | relation: Make a visit | date: 2009-10-05"}
+{"pair_id": 24759, "prediction": "type: fact_at_date | subject: Anupong Paochinda | relation: Make a visit | date: 2009-10-05"}
 {"pair_id": 14221, "prediction": "type: next_after | subject: Mahmoud Ahmadinejad | relation: Make a visit | date: 2009-01-28"}
 {"pair_id": 21886, "prediction": "type: next_after | subject: Shigeru Ishiba | relation: Make statement | date: 2006-06-26"}
 {"pair_id": 34754, "prediction": "type: previous_before | subject: Mbhazima Samuel Shilowa | relation: Make a visit | date: 2010-05-22"}
@@ -505,7 +505,7 @@
 {"pair_id": 15004, "prediction": "type: fact_at_date | subject: Vietnam | relation: Express intent to engage in diplomatic cooperation (such as policy support) | date: 2015-06-26"}
 {"pair_id": 30633, "prediction": "type: fact_at_date | subject: Nuri al-Maliki | relation: Express intent to meet or negotiate | date: 2006-09-12"}
 {"pair_id": 9426, "prediction": "type: next_after | subject: Majid Takht Ravanchi | relation: Make statement | date: 2014-02-03"}
-{"pair_id": 31046, "prediction": "type: fact_at_date | subject: Kōichirq4q Genba | relation: Make statement | date: 2011-01-06"}
+{"pair_id": 31046, "prediction": "type: fact_at_date | subject: Kōichirō Genba | relation: Make statement | date: 2011-01-06"}
 {"pair_id": 30625, "prediction": "type: fact_at_date | subject: Nuri al-Maliki | relation: Express intent to meet or negotiate | date: 2011-05-12"}
 {"pair_id": 3346, "prediction": "type: fact_at_date | subject: Yoshihiko Noda | relation: Make statement | date: 2012-06-11"}
 {"pair_id": 11173, "prediction": "type: fact_at_date | subject: Behrouz Kamalvandi | relation: Make statement | date: 2014-01-24"}
@@ -585,7 +585,7 @@
 {"pair_id": 4447, "prediction": "type: fact_at_date | subject: Wen Jiabao | relation: Make a visit | date: 2008-05-16"}
 {"pair_id": 11246, "prediction": "type: next_after | subject: Behrouz Kamalvandi | relation: Make statement | date: 2015-04-11"}
 {"pair_id": 4985, "prediction": "type: fact_at_date | subject: Javier Solana | relation: Express intent to meet or negotiate | date: 2006-10-04"}
-{"pair_id": 31057, "prediction": "type: next_after | subject: Kōichirq4qichirq4q Genba | relation: Make statement | date: 2011-09-07"}
+{"pair_id": 31057, "prediction": "type: next_after | subject: Kōichirō Genba | relation: Make statement | date: 2011-09-07"}
 {"pair_id": 15084, "prediction": "type: previous_before | subject: Vietnam | relation: Express intent to engage in diplomatic cooperation (such as policy support) | date: 2009-08-27"}
 {"pair_id": 11140, "prediction": "type: fact_at_date | subject: Behrouz Kamalvandi | relation: Make statement | date: 2014-09-11"}
 {"pair_id": 27408, "prediction": "type: fact_at_date | subject: Straits Exchange Foundation | relation: Consult | date: 2008-04-24"}
@@ -671,7 +671,7 @@
 {"pair_id": 21879, "prediction": "type: next_after | subject: Shigeru Ishiba | relation: Make statement | date: 2008-09-14"}
 {"pair_id": 10927, "prediction": "type: fact_at_date | subject: Thailand | relation: Use conventional military force | date: 2011-02-19"}
 {"pair_id": 18516, "prediction": "type: fact_at_date | subject: Oman | relation: Engage in diplomatic cooperation | date: 2012-05-14"}
-{"pair_id": 15152, "prediction": "type: next_after | subject: Vietnam | relation: Engage in diplomatic cooperation | date: 2009-08-27"}
+{"pair_id": 15152, "prediction": "type: next_after | subject: Vietnam | relation: Express intent to engage in diplomatic cooperation (such as policy support) | date: 2009-08-27"}
 {"pair_id": 24789, "prediction": "type: fact_at_date | subject: Anupong Paochinda | relation: Make a visit | date: 2007-12-25"}
 {"pair_id": 32379, "prediction": "type: next_after | subject: Farm Worker (Taiwan) | relation: Cooperate economically | date: 2006-04-19"}
 {"pair_id": 34385, "prediction": "type: fact_at_date | subject: Thailand | relation: Express intent to cooperate economically | date: 2007-02-27"}
@@ -683,7 +683,7 @@
 {"pair_id": 25824, "prediction": "type: fact_at_date | subject: Yasuo Fukuda | relation: Make statement | date: 2008-05-12"}
 {"pair_id": 4311, "prediction": "type: previous_before | subject: Haider Al-Abadi | relation: Make statement | date: 2015-01-22"}
 {"pair_id": 23879, "prediction": "type: fact_at_date | subject: Citizen (Thailand) | relation: Use unconventional violence | date: 2012-03-17"}
-{"pair_id": 14272, "prediction": "type: previous_before | subject: Mahmoud Ahmadinejad | relation: Make a visit | date: 2006-04-11"}
+{"pair_id": 14272, "prediction": "type: fact_at_date | subject: Mahmoud Ahmadinejad | relation: Make a visit | date: 2006-04-11"}
 {"pair_id": 20880, "prediction": "type: previous_before | subject: Mulatu Teshome | relation: Make statement | date: 2015-07-23"}
 {"pair_id": 26728, "prediction": "type: fact_at_date | subject: Dmitry Anatolyevich Medvedev | relation: Praise or endorse | date: 2009-10-11"}
 {"pair_id": 13249, "prediction": "type: next_after | subject: Wen Jiabao | relation: Make statement | date: 2008-04-08"}
@@ -694,10 +694,10 @@
 {"pair_id": 3408, "prediction": "type: previous_before | subject: Yoshihiko Noda | relation: Make statement | date: 2012-05-12"}
 {"pair_id": 15180, "prediction": "type: next_after | subject: Vietnam | relation: Express intent to engage in diplomatic cooperation (such as policy support) | date: 2008-07-26"}
 {"pair_id": 13122, "prediction": "type: next_after | subject: Wen Jiabao | relation: Make statement | date: 2008-04-08"}
-{"pair_id": 4856, "prediction": "type: next_after | subject: South Sudan | relation: Express intent to meet or negotiate | date: 2006-09-19"}
+{"pair_id": 4856, "prediction": "type: next_after | subject: Javier Solana | relation: Express intent to meet or negotiate | date: 2006-09-19"}
 {"pair_id": 26730, "prediction": "type: next_after | subject: Dmitry Anatolyevich Medvedev | relation: Praise or endorse | date: 2009-10-11"}
 {"pair_id": 18510, "prediction": "type: fact_at_date | subject: Oman | relation: Engage in diplomatic cooperation | date: 2014-12-02"}
-{"pair_id": 18534, "prediction": "type: next_after | subject: South Africa | relation: Engage in diplomatic cooperation | date: 2014-12-02"}
+{"pair_id": 18534, "prediction": "type: next_after | subject: Oman | relation: Engage in diplomatic cooperation | date: 2014-12-02"}
 {"pair_id": 13259, "prediction": "type: fact_at_date | subject: Wen Jiabao | relation: Make statement | date: 2008-02-19"}
 {"pair_id": 20297, "prediction": "type: next_after | subject: Vietnam | relation: Engage in negotiation | date: 2009-02-16"}
 {"pair_id": 4847, "prediction": "type: fact_at_date | subject: Javier Solana | relation: Express intent to meet or negotiate | date: 2007-10-20"}
@@ -706,10 +706,10 @@
 {"pair_id": 20311, "prediction": "type: next_after | subject: Vietnam | relation: Express intent to meet or negotiate | date: 2009-07-06"}
 {"pair_id": 4529, "prediction": "type: fact_at_date | subject: Wen Jiabao | relation: Make a visit | date: 2006-06-29"}
 {"pair_id": 10922, "prediction": "type: fact_at_date | subject: Thailand | relation: Use conventional military force | date: 2011-02-05"}
-{"pair_id": 13186, "prediction": "type: next_after | subject: Alberto Fujimori | relation: Make statement | date: 2008-04-14"}
+{"pair_id": 13186, "prediction": "type: next_after | subject: Wen Jiabao | relation: Make statement | date: 2008-04-14"}
 {"pair_id": 15118, "prediction": "type: next_after | subject: Vietnam | relation: Express intent to engage in diplomatic cooperation (such as policy support) | date: 2007-11-29"}
 {"pair_id": 11159, "prediction": "type: fact_at_date | subject: Behrouz Kamalvandi | relation: Make statement | date: 2014-01-23"}
-{"pair_id": 15042, "prediction": "type: previous_before | subject: China | relation: Engage in diplomatic cooperation | date: 2011-10-31"}
+{"pair_id": 15042, "prediction": "type: previous_before | subject: Vietnam | relation: Engage in diplomatic cooperation | date: 2011-10-31"}
 {"pair_id": 20936, "prediction": "type: previous_before | subject: Mulatu Teshome | relation: Make statement | date: 2014-10-27"}
 {"pair_id": 14268, "prediction": "type: fact_at_date | subject: Mahmoud Ahmadinejad | relation: Make a visit | date: 2006-03-16"}
 {"pair_id": 4515, "prediction": "type: fact_at_date | subject: Wen Jiabao | relation: Make a visit | date: 2009-02-08"}
@@ -719,14 +719,14 @@
 {"pair_id": 9444, "prediction": "type: fact_at_date | subject: Majid Takht Ravanchi | relation: Make statement | date: 2015-03-11"}
 {"pair_id": 18573, "prediction": "type: fact_at_date | subject: Oman | relation: Engage in diplomatic cooperation | date: 2013-05-14"}
 {"pair_id": 11166, "prediction": "type: fact_at_date | subject: Behrouz Kamalvandi | relation: Make statement | date: 2014-10-21"}
-{"pair_id": 34925, "prediction": "type: fact_at_date | subject: Maríngela Holguíngela Holguíngela Holguíngela Holguíngela"}
-{"pair_id": 15104, "prediction": "type: next_after | subject: Vietnam | relation: Engage in diplomatic cooperation | date: 2012-08-17"}
+{"pair_id": 34925, "prediction": "type: fact_at_date | subject: María Ángela Holguín | relation: Consult | date: 2010-08-09"}
+{"pair_id": 15104, "prediction": "type: next_after | subject: Vietnam | relation: Express intent to engage in diplomatic cooperation (such as policy support) | date: 2012-08-17"}
 {"pair_id": 14173, "prediction": "type: next_after | subject: South Africa | relation: Make a visit | date: 2008-06-26"}
 {"pair_id": 4968, "prediction": "type: next_after | subject: Javier Solana | relation: Express intent to meet or negotiate | date: 2007-11-30"}
 {"pair_id": 9370, "prediction": "type: next_after | subject: Majid Takht Ravanchi | relation: Make statement | date: 2015-07-15"}
-{"pair_id": 34927, "prediction": "type: next_after | subject: María Ángela Holguíngela Holguíngela Holguíngela Holguqxq"}
+{"pair_id": 34927, "prediction": "type: next_after | subject: María Ángela Holguín | relation: Consult | date: 2010-08-09"}
 {"pair_id": 11032, "prediction": "type: fact_at_date | subject: Thailand | relation: Use conventional military force | date: 2010-01-27"}
-{"pair_id": 4983, "prediction": "type: previous_before | subject: South Sudan | relation: Express intent to meet or negotiate | date: 2008-08-05"}
+{"pair_id": 4983, "prediction": "type: previous_before | subject: Javier Solana | relation: Express intent to meet or negotiate | date: 2008-08-05"}
 {"pair_id": 4418, "prediction": "type: fact_at_date | subject: Wen Jiabao | relation: Make a visit | date: 2008-04-14"}
 {"pair_id": 9464, "prediction": "type: fact_at_date | subject: Majid Takht Ravanchi | relation: Make statement | date: 2014-09-16"}
 {"pair_id": 28855, "prediction": "type: fact_at_date | subject: Business (South Korea) | relation: Cooperate economically | date: 2009-03-26"}
@@ -848,7 +848,7 @@
 {"pair_id": 26768, "prediction": "type: fact_at_date | subject: Dmitry Anatolyevich Medvedev | relation: Praise or endorse | date: 2009-09-17"}
 {"pair_id": 3358, "prediction": "type: next_after | subject: Yoshihiko Noda | relation: Make statement | date: 2011-05-04"}
 {"pair_id": 11249, "prediction": "type: fact_at_date | subject: Behrouz Kamalvandi | relation: Make statement | date: 2015-11-03"}
-{"pair_id": 15114, "prediction": "type: fact_at_date | subject: Vietnam | relation: Engage in diplomatic cooperation | date: 2007-11-29"}
+{"pair_id": 15114, "prediction": "type: fact_at_date | subject: Vietnam | relation: Express intent to engage in diplomatic cooperation (such as policy support) | date: 2007-11-29"}
 {"pair_id": 4943, "prediction": "type: fact_at_date | subject: Javier Solana | relation: Express intent to meet or negotiate | date: 2006-09-02"}
 {"pair_id": 4159, "prediction": "type: fact_at_date | subject: Haider Al-Abadi | relation: Make statement | date: 2014-10-26"}
 {"pair_id": 11306, "prediction": "type: fact_at_date | subject: Behrouz Kamalvandi | relation: Make statement | date: 2014-11-11"}
@@ -956,7 +956,7 @@
 {"pair_id": 5002, "prediction": "type: next_after | subject: Javier Solana | relation: Express intent to meet or negotiate | date: 2006-07-09"}
 {"pair_id": 34389, "prediction": "type: next_after | subject: Thailand | relation: Express intent to cooperate economically | date: 2007-02-27"}
 {"pair_id": 30001, "prediction": "type: previous_before | subject: Barack Obama | relation: Make statement | date: 2008-10-29"}
-{"pair_id": 31036, "prediction": "type: next_after | subject: Kōichirq4q Genba | relation: Make statement | date: 2011-01-05"}
+{"pair_id": 31036, "prediction": "type: next_after | subject: Kōichirō Genba | relation: Make statement | date: 2011-01-05"}
 {"pair_id": 4932, "prediction": "type: next_after | subject: Javier Solana | relation: Express intent to meet or negotiate | date: 2006-06-28"}
 {"pair_id": 34546, "prediction": "type: fact_at_date | subject: Nuri al-Maliki | relation: Make optimistic comment | date: 2009-10-14"}
 {"pair_id": 13262, "prediction": "type: next_after | subject: Wen Jiabao | relation: Make statement | date: 2008-02-14"}
@@ -1168,7 +1168,7 @@
 {"pair_id": 11052, "prediction": "type: previous_before | subject: Thailand | relation: Use conventional military force | date: 2011-02-05"}
 {"pair_id": 14209, "prediction": "type: previous_before | subject: Mahmoud Ahmadinejad | relation: Make a visit | date: 2006-08-26"}
 {"pair_id": 26727, "prediction": "type: fact_at_date | subject: Dmitry Anatolyevich Medvedev | relation: Praise or endorse | date: 2009-10-24"}
-{"pair_id": 32885, "prediction": "type: previous_before | subject: Head of Government (Qatar) | relation: Consult | date: 2010-11-06"}
+{"pair_id": 32885, "prediction": "type: previous_before | subject: Head of Government (Qatar) | relation: Engage in negotiation | date: 2010-11-06"}
 {"pair_id": 15132, "prediction": "type: next_after | subject: Vietnam | relation: Express intent to engage in diplomatic cooperation (such as policy support) | date: 2008-07-25"}
 {"pair_id": 4347, "prediction": "type: fact_at_date | subject: Haider Al-Abadi | relation: Make statement | date: 2014-11-03"}
 {"pair_id": 4148, "prediction": "type: next_after | subject: Haider Al-Abadi | relation: Make statement | date: 2014-10-16"}
@@ -1187,13 +1187,13 @@
 {"pair_id": 4241, "prediction": "type: previous_before | subject: Haider Al-Abadi | relation: Make statement | date: 2015-11-30"}
 {"pair_id": 30620, "prediction": "type: fact_at_date | subject: Nuri al-Maliki | relation: Express intent to meet or negotiate | date: 2008-12-19"}
 {"pair_id": 20877, "prediction": "type: fact_at_date | subject: Mulatu Teshome | relation: Make statement | date: 2015-09-10"}
-{"pair_id": 15020, "prediction": "type: next_after | subject: Vietnam | relation: Engage in diplomatic cooperation | date: 2008-07-26"}
+{"pair_id": 15020, "prediction": "type: next_after | subject: Vietnam | relation: Express intent to engage in diplomatic cooperation (such as policy support) | date: 2008-07-26"}
 {"pair_id": 13149, "prediction": "type: fact_at_date | subject: Wen Jiabao | relation: Make statement | date: 2008-03-10"}
 {"pair_id": 3338, "prediction": "type: previous_before | subject: Yoshihiko Noda | relation: Make statement | date: 2011-09-15"}
 {"pair_id": 18490, "prediction": "type: fact_at_date | subject: Oman | relation: Engage in diplomatic cooperation | date: 2014-03-07"}
 {"pair_id": 24769, "prediction": "type: fact_at_date | subject: Anupong Paochinda | relation: Make a visit | date: 2010-07-07"}
 {"pair_id": 24794, "prediction": "type: fact_at_date | subject: Anupong Paochinda | relation: Make a visit | date: 2009-06-10"}
-{"pair_id": 15041, "prediction": "type: next_after | subject: Vietnam | relation: Engage in diplomatic cooperation | date: 2011-10-31"}
+{"pair_id": 15041, "prediction": "type: next_after | subject: Vietnam | relation: Express intent to engage in diplomatic cooperation (such as policy support) | date: 2011-10-31"}
 {"pair_id": 32380, "prediction": "type: next_after | subject: Farm Worker (Taiwan) | relation: Cooperate economically | date: 2006-04-20"}
 {"pair_id": 24784, "prediction": "type: next_after | subject: Anupong Paochinda | relation: Make a visit | date: 2008-07-14"}
 {"pair_id": 4229, "prediction": "type: fact_at_date | subject: Haider Al-Abadi | relation: Make statement | date: 2015-07-13"}
@@ -1215,7 +1215,7 @@
 {"pair_id": 4297, "prediction": "type: previous_before | subject: Haider Al-Abadi | relation: Make statement | date: 2014-10-16"}
 {"pair_id": 20864, "prediction": "type: next_after | subject: Mulatu Teshome | relation: Make statement | date: 2014-02-04"}
 {"pair_id": 5018, "prediction": "type: previous_before | subject: Javier Solana | relation: Express intent to meet or negotiate | date: 2008-06-17"}
-{"pair_id": 30680, "prediction": "type: previous_before | subject: Laos | relation: Engage in diplomatic cooperation | date: 2011-11-01"}
+{"pair_id": 30680, "prediction": "type: previous_before | subject: Laos | relation: Express intent to engage in diplomatic cooperation (such as policy support) | date: 2011-11-01"}
 {"pair_id": 14223, "prediction": "type: previous_before | subject: Mahmoud Ahmadinejad | relation: Make a visit | date: 2009-01-30"}
 {"pair_id": 4931, "prediction": "type: fact_at_date | subject: Javier Solana | relation: Express intent to meet or negotiate | date: 2006-06-30"}
 {"pair_id": 18467, "prediction": "type: fact_at_date | subject: Oman | relation: Engage in diplomatic cooperation | date: 2011-10-20"}
@@ -1434,7 +1434,7 @@
 {"pair_id": 30666, "prediction": "type: previous_before | subject: Laos | relation: Express intent to engage in diplomatic cooperation (such as policy support) | date: 2011-12-14"}
 {"pair_id": 21866, "prediction": "type: next_after | subject: Shigeru Ishiba | relation: Make statement | date: 2008-05-09"}
 {"pair_id": 3201, "prediction": "type: fact_at_date | subject: Yoshihiko Noda | relation: Make statement | date: 2012-05-02"}
-{"pair_id": 30033, "prediction": "type: fact_at_date | subject: Ma Ying Jeou and Vietnam | relation: Cooperate economically | date: 2009-05-17"}
+{"pair_id": 30033, "prediction": "type: fact_at_date | subject: Ma Ying Jeou | relation: Cooperate economically | date: 2009-05-17"}
 {"pair_id": 15091, "prediction": "type: previous_before | subject: Vietnam | relation: Express intent to engage in diplomatic cooperation (such as policy support) | date: 2008-06-02"}
 {"pair_id": 24849, "prediction": "type: previous_before | subject: Anupong Paochinda | relation: Make a visit | date: 2007-12-25"}
 {"pair_id": 21868, "prediction": "type: fact_at_date | subject: Shigeru Ishiba | relation: Make statement | date: 2008-04-18"}
@@ -1501,7 +1501,7 @@
 {"pair_id": 3294, "prediction": "type: next_after | subject: Yoshihiko Noda | relation: Make statement | date: 2012-08-24"}
 {"pair_id": 28889, "prediction": "type: fact_at_date | subject: Business (South Korea) | relation: Cooperate economically | date: 2009-01-21"}
 {"pair_id": 15069, "prediction": "type: next_after | subject: Vietnam | relation: Express intent to engage in diplomatic cooperation (such as policy support) | date: 2011-01-21"}
-{"pair_id": 34923, "prediction": "type: fact_at_date | subject: Maríngela Holguíngela Holguíngela Holguíngela Holguíngela"}
+{"pair_id": 34923, "prediction": "type: fact_at_date | subject: María Ángela Holguín | relation: Consult | date: 2010-08-26"}
 {"pair_id": 4474, "prediction": "type: fact_at_date | subject: Wen Jiabao | relation: Make a visit | date: 2008-05-15"}
 {"pair_id": 14312, "prediction": "type: next_after | subject: Mahmoud Ahmadinejad | relation: Make a visit | date: 2009-07-23"}
 {"pair_id": 14269, "prediction": "type: fact_at_date | subject: Mahmoud Ahmadinejad | relation: Make a visit | date: 2006-04-13"}
@@ -1583,7 +1583,7 @@
 {"pair_id": 24775, "prediction": "type: fact_at_date | subject: Anupong Paochinda | relation: Make a visit | date: 2010-05-12"}
 {"pair_id": 32890, "prediction": "type: next_after | subject: Head of Government (Qatar) | relation: Consult | date: 2008-11-11"}
 {"pair_id": 29076, "prediction": "type: next_after | subject: Cabinet / Council of Ministers / Advisors (Thailand) | relation: Impose state of emergency or martial law | date: 2005-07-22"}
-{"pair_id": 31029, "prediction": "type: next_after | subject: Kōichirq4q Genba | relation: Make statement | date: 2011-09-21"}
+{"pair_id": 31029, "prediction": "type: next_after | subject: Kōichirō Genba | relation: Make statement | date: 2011-09-21"}
 {"pair_id": 4382, "prediction": "type: fact_at_date | subject: Wen Jiabao | relation: Make a visit | date: 2006-07-31"}
 {"pair_id": 23921, "prediction": "type: fact_at_date | subject: Citizen (Thailand) | relation: Use unconventional violence | date: 2010-05-03"}
 {"pair_id": 14355, "prediction": "type: next_after | subject: Mahmoud Ahmadinejad | relation: Make a visit | date: 2008-09-07"}
@@ -1596,7 +1596,7 @@
 {"pair_id": 4191, "prediction": "type: next_after | subject: Haider Al-Abadi | relation: Make statement | date: 2015-12-28"}
 {"pair_id": 4472, "prediction": "type: previous_before | subject: Wen Jiabao | relation: Make a visit | date: 2008-05-19"}
 {"pair_id": 23914, "prediction": "type: fact_at_date | subject: Citizen (Thailand) | relation: Use unconventional violence | date: 2013-03-18"}
-{"pair_id": 31058, "prediction": "type: previous_before | subject: Kōichirq4q Genba | relation: Make statement | date: 2011-09-07"}
+{"pair_id": 31058, "prediction": "type: previous_before | subject: Kōichirō Genba | relation: Make statement | date: 2011-09-07"}
 {"pair_id": 30916, "prediction": "type: next_after | subject: Citizen (Thailand) | relation: Express intent to meet or negotiate | date: 2009-10-08"}
 {"pair_id": 21910, "prediction": "type: fact_at_date | subject: Shigeru Ishiba | relation: Make statement | date: 2008-05-31"}
 {"pair_id": 4505, "prediction": "type: next_after | subject: Wen Jiabao | relation: Make a visit | date: 2007-06-06"}
@@ -1659,7 +1659,7 @@
 {"pair_id": 3354, "prediction": "type: fact_at_date | subject: Yoshihiko Noda | relation: Make statement | date: 2011-05-04"}
 {"pair_id": 24812, "prediction": "type: next_after | subject: Anupong Paochinda | relation: Make a visit | date: 2009-10-05"}
 {"pair_id": 30683, "prediction": "type: fact_at_date | subject: Laos | relation: Express intent to engage in diplomatic cooperation (such as policy support) | date: 2009-09-12"}
-{"pair_id": 18579, "prediction": "type: fact_at_date | subject: Oman | relation: Engage in diplomatic cooperation | date: 2015-09-23"}
+{"pair_id": 18579, "prediction": "type: fact_at_date | subject: Oman | relation: Express intent to engage in diplomatic cooperation (such as policy support) | date: 2015-09-23"}
 {"pair_id": 4193, "prediction": "type: fact_at_date | subject: Haider Al-Abadi | relation: Make statement | date: 2015-04-09"}
 {"pair_id": 4916, "prediction": "type: fact_at_date | subject: Javier Solana | relation: Express intent to meet or negotiate | date: 2006-07-05"}
 {"pair_id": 11011, "prediction": "type: fact_at_date | subject: Thailand | relation: Use conventional military force | date: 2008-10-17"}
@@ -1710,13 +1710,13 @@
 {"pair_id": 4860, "prediction": "type: fact_at_date | subject: Javier Solana | relation: Express intent to meet or negotiate | date: 2007-10-16"}
 {"pair_id": 13270, "prediction": "type: next_after | subject: Wen Jiabao | relation: Make statement | date: 2008-03-04"}
 {"pair_id": 3343, "prediction": "type: next_after | subject: Yoshihiko Noda | relation: Make statement | date: 2011-08-13"}
-{"pair_id": 27401, "prediction": "type: fact_at_date | subject: Straits Exchange Foundation | relation: Engage in negotiation | date: 2008-08-27"}
+{"pair_id": 27401, "prediction": "type: fact_at_date | subject: Straits Exchange Foundation | relation: Consult | date: 2008-08-27"}
 {"pair_id": 15029, "prediction": "type: fact_at_date | subject: Vietnam | relation: Express intent to engage in diplomatic cooperation (such as policy support) | date: 2007-05-29"}
 {"pair_id": 4232, "prediction": "type: next_after | subject: Haider Al-Abadi | relation: Make statement | date: 2015-06-25"}
 {"pair_id": 26744, "prediction": "type: next_after | subject: Dmitry Anatolyevich Medvedev | relation: Praise or endorse | date: 2009-10-10"}
 {"pair_id": 13277, "prediction": "type: next_after | subject: Wen Jiabao | relation: Make statement | date: 2008-02-14"}
 {"pair_id": 24810, "prediction": "type: fact_at_date | subject: Anupong Paochinda | relation: Make a visit | date: 2009-10-05"}
-{"pair_id": 31030, "prediction": "type: previous_before | subject: Kōichirq4q Genba | relation: Make statement | date: 2011-09-21"}
+{"pair_id": 31030, "prediction": "type: previous_before | subject: Kōichirō Genba | relation: Make statement | date: 2011-09-21"}
 {"pair_id": 4477, "prediction": "type: next_after | subject: Wen Jiabao | relation: Make a visit | date: 2008-05-14"}
 {"pair_id": 4219, "prediction": "type: next_after | subject: Haider Al-Abadi | relation: Make statement | date: 2015-08-19"}
 {"pair_id": 4398, "prediction": "type: fact_at_date | subject: Wen Jiabao | relation: Make a visit | date: 2009-03-07"}
@@ -1779,7 +1779,7 @@
 {"pair_id": 4407, "prediction": "type: next_after | subject: Wen Jiabao | relation: Make a visit | date: 2008-05-27"}
 {"pair_id": 14332, "prediction": "type: fact_at_date | subject: Mahmoud Ahmadinejad | relation: Make a visit | date: 2008-06-26"}
 {"pair_id": 15147, "prediction": "type: previous_before | subject: Vietnam | relation: Express intent to engage in diplomatic cooperation (such as policy support) | date: 2009-12-07"}
-{"pair_id": 31044, "prediction": "type: previous_before | subject: Kōichirq4q Genba | relation: Make statement | date: 2011-09-24"}
+{"pair_id": 31044, "prediction": "type: previous_before | subject: Kōichirō Genba | relation: Make statement | date: 2011-09-24"}
 {"pair_id": 34551, "prediction": "type: previous_before | subject: Nuri al-Maliki | relation: Make optimistic comment | date: 2009-10-14"}
 {"pair_id": 5001, "prediction": "type: fact_at_date | subject: Javier Solana | relation: Express intent to meet or negotiate | date: 2006-09-01"}
 {"pair_id": 18526, "prediction": "type: next_after | subject: Oman | relation: Engage in diplomatic cooperation | date: 2014-03-07"}
@@ -1847,7 +1847,7 @@
 {"pair_id": 21870, "prediction": "type: fact_at_date | subject: Shigeru Ishiba | relation: Make statement | date: 2008-03-05"}
 {"pair_id": 33187, "prediction": "type: fact_at_date | subject: Iran | relation: Express intent to meet or negotiate | date: 2005-11-07"}
 {"pair_id": 4838, "prediction": "type: fact_at_date | subject: Javier Solana | relation: Express intent to meet or negotiate | date: 2007-05-21"}
-{"pair_id": 27447, "prediction": "type: fact_at_date | subject: Straits Exchange Foundation | relation: Engage in negotiation | date: 2011-03-10"}
+{"pair_id": 27447, "prediction": "type: fact_at_date | subject: Straits Exchange Foundation | relation: Consult | date: 2011-03-10"}
 {"pair_id": 4831, "prediction": "type: fact_at_date | subject: Javier Solana | relation: Express intent to meet or negotiate | date: 2008-05-20"}
 {"pair_id": 4478, "prediction": "type: next_after | subject: Wen Jiabao | relation: Make a visit | date: 2008-05-15"}
 {"pair_id": 9492, "prediction": "type: fact_at_date | subject: Majid Takht Ravanchi | relation: Make statement | date: 2014-08-10"}
@@ -1866,7 +1866,7 @@
 {"pair_id": 9468, "prediction": "type: next_after | subject: Majid Takht Ravanchi | relation: Make statement | date: 2014-09-15"}
 {"pair_id": 4840, "prediction": "type: fact_at_date | subject: Javier Solana | relation: Express intent to meet or negotiate | date: 2007-06-06"}
 {"pair_id": 14193, "prediction": "type: next_after | subject: Mahmoud Ahmadinejad | relation: Make a visit | date: 2008-09-10"}
-{"pair_id": 31053, "prediction": "type: fact_at_date | subject: Kōichirq4q Genba | relation: Make statement | date: 2011-09-07"}
+{"pair_id": 31053, "prediction": "type: fact_at_date | subject: Kōichirō Genba | relation: Make statement | date: 2011-09-07"}
 {"pair_id": 4400, "prediction": "type: next_after | subject: Wen Jiabao | relation: Make a visit | date: 2009-03-07"}
 {"pair_id": 20341, "prediction": "type: previous_before | subject: Vietnam | relation: Express intent to meet or negotiate | date: 2007-06-04"}
 {"pair_id": 11174, "prediction": "type: fact_at_date | subject: Behrouz Kamalvandi | relation: Make statement | date: 2014-01-23"}
@@ -1879,7 +1879,7 @@
 {"pair_id": 4573, "prediction": "type: fact_at_date | subject: Wen Jiabao | relation: Make a visit | date: 2008-10-17"}
 {"pair_id": 13253, "prediction": "type: fact_at_date | subject: Wen Jiabao | relation: Make statement | date: 2008-04-10"}
 {"pair_id": 18504, "prediction": "type: fact_at_date | subject: Oman | relation: Engage in diplomatic cooperation | date: 2015-03-19"}
-{"pair_id": 34929, "prediction": "type: previous_before | subject: Maríngela Holguíngela Holguíngela Holguíngela Holguíngela Holgu"}
+{"pair_id": 34929, "prediction": "type: previous_before | subject: María Ángela Holguín | relation: Consult | date: 2010-08-26"}
 {"pair_id": 4356, "prediction": "type: fact_at_date | subject: Haider Al-Abadi | relation: Make statement | date: 2015-08-19"}
 {"pair_id": 15017, "prediction": "type: fact_at_date | subject: Vietnam | relation: Express intent to engage in diplomatic cooperation (such as policy support) | date: 2008-07-25"}
 {"pair_id": 4561, "prediction": "type: next_after | subject: Wen Jiabao | relation: Make a visit | date: 2008-02-07"}
@@ -1980,7 +1980,7 @@
 {"pair_id": 10886, "prediction": "type: fact_at_date | subject: Thailand | relation: Use conventional military force | date: 2011-02-16"}
 {"pair_id": 3262, "prediction": "type: fact_at_date | subject: Yoshihiko Noda | relation: Make statement | date: 2012-03-10"}
 {"pair_id": 13228, "prediction": "type: next_after | subject: Wen Jiabao | relation: Make statement | date: 2008-04-03"}
-{"pair_id": 34926, "prediction": "type: fact_at_date | subject: Maríngela Holguíngela Holguíngela Holguíngela Holguíngela"}
+{"pair_id": 34926, "prediction": "type: fact_at_date | subject: María Ángela Holguín | relation: Consult | date: 2015-08-26"}
 {"pair_id": 15130, "prediction": "type: fact_at_date | subject: Vietnam | relation: Express intent to engage in diplomatic cooperation (such as policy support) | date: 2008-07-26"}
 {"pair_id": 9496, "prediction": "type: next_after | subject: Majid Takht Ravanchi | relation: Make statement | date: 2014-07-01"}
 {"pair_id": 9401, "prediction": "type: fact_at_date | subject: Majid Takht Ravanchi | relation: Make statement | date: 2014-06-17"}
@@ -2002,7 +2002,7 @@
 {"pair_id": 20330, "prediction": "type: fact_at_date | subject: Vietnam | relation: Express intent to meet or negotiate | date: 2014-06-17"}
 {"pair_id": 18496, "prediction": "type: fact_at_date | subject: Oman | relation: Engage in diplomatic cooperation | date: 2014-03-04"}
 {"pair_id": 4372, "prediction": "type: next_after | subject: Wen Jiabao | relation: Make a visit | date: 2005-04-12"}
-{"pair_id": 29090, "prediction": "type: next_after | subject: Cabinet / Council of Ministers / Advisors (Thailand) | relation: Impose state of emergency or martial law | date: 2005-07-21"}
+{"pair_id": 29090, "prediction": "type: next_after | subject: Cabinet / Council of Ministers / Advisors (Thailand) | relation: Declare of emergency or martial law | date: 2005-07-21"}
 {"pair_id": 29988, "prediction": "type: fact_at_date | subject: Barack Obama | relation: Make statement | date: 2009-02-01"}
 {"pair_id": 32892, "prediction": "type: previous_before | subject: Head of Government (Qatar) | relation: Engage in negotiation | date: 2009-12-22"}
 {"pair_id": 9375, "prediction": "type: fact_at_date | subject: Majid Takht Ravanchi | relation: Make statement | date: 2014-04-13"}
@@ -2095,12 +2095,12 @@
 {"pair_id": 23911, "prediction": "type: previous_before | subject: Citizen (Thailand) | relation: Use unconventional violence | date: 2011-01-02"}
 {"pair_id": 18589, "prediction": "type: next_after | subject: Oman | relation: Engage in diplomatic cooperation | date: 2015-03-30"}
 {"pair_id": 20400, "prediction": "type: fact_at_date | subject: Vietnam | relation: Express intent to meet or negotiate | date: 2008-06-02"}
-{"pair_id": 15075, "prediction": "type: next_after | subject: Vietnam | relation: Engage in diplomatic cooperation | date: 2008-09-09"}
+{"pair_id": 15075, "prediction": "type: next_after | subject: Vietnam | relation: Express intent to engage in diplomatic cooperation (such as policy support) | date: 2008-09-09"}
 {"pair_id": 3418, "prediction": "type: fact_at_date | subject: Yoshihiko Noda | relation: Make statement | date: 2012-03-03"}
 {"pair_id": 9445, "prediction": "type: fact_at_date | subject: Majid Takht Ravanchi | relation: Make statement | date: 2015-02-27"}
 {"pair_id": 4902, "prediction": "type: fact_at_date | subject: Javier Solana | relation: Express intent to meet or negotiate | date: 2007-06-06"}
 {"pair_id": 14286, "prediction": "type: previous_before | subject: Mahmoud Ahmadinejad | relation: Make a visit | date: 2008-09-02"}
-{"pair_id": 35105, "prediction": "type: fact_at_date | subject: Haider Al-Abadi | relation: Consult | date: 2014-10-19"}
+{"pair_id": 35105, "prediction": "type: fact_at_date | subject: Haider Al-Abadi | relation: Engage in negotiation | date: 2014-10-19"}
 {"pair_id": 11203, "prediction": "type: fact_at_date | subject: Behrouz Kamalvandi | relation: Make statement | date: 2015-04-14"}
 {"pair_id": 14245, "prediction": "type: fact_at_date | subject: Mahmoud Ahmadinejad | relation: Make a visit | date: 2009-04-21"}
 {"pair_id": 25793, "prediction": "type: next_after | subject: Yasuo Fukuda | relation: Make statement | date: 2008-06-30"}
@@ -2147,7 +2147,7 @@
 {"pair_id": 13114, "prediction": "type: fact_at_date | subject: Wen Jiabao | relation: Make statement | date: 2010-08-25"}
 {"pair_id": 5047, "prediction": "type: fact_at_date | subject: Javier Solana | relation: Express intent to meet or negotiate | date: 2006-09-03"}
 {"pair_id": 4485, "prediction": "type: next_after | subject: Wen Jiabao | relation: Make a visit | date: 2008-09-29"}
-{"pair_id": 27450, "prediction": "type: fact_at_date | subject: Straits Exchange Foundation | relation: Engage in negotiation | date: 2013-06-21"}
+{"pair_id": 27450, "prediction": "type: fact_at_date | subject: Straits Exchange Foundation | relation: Consult | date: 2013-06-21"}
 {"pair_id": 20867, "prediction": "type: fact_at_date | subject: Mulatu Teshome | relation: Make statement | date: 2015-10-01"}
 {"pair_id": 20336, "prediction": "type: fact_at_date | subject: Vietnam | relation: Express intent to meet or negotiate | date: 2007-06-04"}
 {"pair_id": 18518, "prediction": "type: fact_at_date | subject: Oman | relation: Engage in diplomatic cooperation | date: 2013-04-09"}
@@ -2452,7 +2452,7 @@
 {"pair_id": 30621, "prediction": "type: fact_at_date | subject: Nuri al-Maliki | relation: Express intent to meet or negotiate | date: 2011-05-12"}
 {"pair_id": 11265, "prediction": "type: fact_at_date | subject: Behrouz Kamalvandi | relation: Make statement | date: 2014-02-06"}
 {"pair_id": 29086, "prediction": "type: fact_at_date | subject: Cabinet / Council of Ministers / Advisors (Thailand) | relation: Impose state of emergency or martial law | date: 2005-07-21"}
-{"pair_id": 31051, "prediction": "type: previous_before | subject: Kōichirq4q Genba | relation: Make statement | date: 2011-01-06"}
+{"pair_id": 31051, "prediction": "type: previous_before | subject: Kōichirō Genba | relation: Make statement | date: 2011-01-06"}
 {"pair_id": 4329, "prediction": "type: fact_at_date | subject: Haider Al-Abadi | relation: Make statement | date: 2015-09-28"}
 {"pair_id": 3233, "prediction": "type: previous_before | subject: Yoshihiko Noda | relation: Make statement | date: 2011-09-23"}
 {"pair_id": 23922, "prediction": "type: fact_at_date | subject: Citizen (Thailand) | relation: Use unconventional violence | date: 2011-01-02"}
@@ -2488,10 +2488,10 @@
 {"pair_id": 29058, "prediction": "type: fact_at_date | subject: Cabinet / Council of Ministers / Advisors (Thailand) | relation: Impose state of emergency or martial law | date: 2010-07-14"}
 {"pair_id": 20327, "prediction": "type: previous_before | subject: Vietnam | relation: Engage in negotiation | date: 2013-08-01"}
 {"pair_id": 30650, "prediction": "type: next_after | subject: Nuri al-Maliki | relation: Express intent to meet or negotiate | date: 2006-09-05"}
-{"pair_id": 15087, "prediction": "type: fact_at_date | subject: Vietnam | relation: Engage in diplomatic cooperation | date: 2007-11-29"}
+{"pair_id": 15087, "prediction": "type: fact_at_date | subject: Vietnam | relation: Express intent to engage in diplomatic cooperation (such as policy support) | date: 2007-11-29"}
 {"pair_id": 29055, "prediction": "type: next_after | subject: Cabinet / Council of Ministers / Advisors (Thailand) | relation: Impose state of emergency or martial law | date: 2009-04-17"}
 {"pair_id": 30827, "prediction": "type: previous_before | subject: France | relation: Make a visit | date: 2010-06-03"}
-{"pair_id": 24803, "prediction": "type: fact_at_date | subject: Paochinda | relation: Make a visit | date: 2007-10-10"}
+{"pair_id": 24803, "prediction": "type: fact_at_date | subject: Anupong Paochinda | relation: Make a visit | date: 2007-10-10"}
 {"pair_id": 3366, "prediction": "type: previous_before | subject: Yoshihiko Noda | relation: Make statement | date: 2011-11-12"}
 {"pair_id": 18452, "prediction": "type: fact_at_date | subject: Oman | relation: Engage in diplomatic cooperation | date: 2013-05-14"}
 {"pair_id": 25763, "prediction": "type: fact_at_date | subject: Yasuo Fukuda | relation: Make statement | date: 2008-06-01"}
@@ -2601,7 +2601,7 @@
 {"pair_id": 34155, "prediction": "type: fact_at_date | subject: Federica Mogherini | relation: Express intent to meet or negotiate | date: 2015-07-23"}
 {"pair_id": 4820, "prediction": "type: next_after | subject: Javier Solana | relation: Express intent to meet or negotiate | date: 2005-05-19"}
 {"pair_id": 34471, "prediction": "type: fact_at_date | subject: Islamic Courts Union | relation: Use conventional military force | date: 2006-12-27"}
-{"pair_id": 27416, "prediction": "type: next_after | subject: Straits Exchange Foundation | relation: Engage in diplomatic cooperation | date: 2008-04-21"}
+{"pair_id": 27416, "prediction": "type: next_after | subject: Straits Exchange Foundation | relation: Engage in negotiation | date: 2008-04-21"}
 {"pair_id": 14353, "prediction": "type: fact_at_date | subject: Mahmoud Ahmadinejad | relation: Make a visit | date: 2008-09-08"}
 {"pair_id": 3229, "prediction": "type: fact_at_date | subject: Yoshihiko Noda | relation: Make statement | date: 2011-09-22"}
 {"pair_id": 9489, "prediction": "type: next_after | subject: Majid Takht Ravanchi | relation: Make statement | date: 2014-12-29"}
@@ -2860,7 +2860,7 @@
 {"pair_id": 11097, "prediction": "type: fact_at_date | subject: Behrouz Kamalvandi | relation: Make statement | date: 2014-03-05"}
 {"pair_id": 4923, "prediction": "type: fact_at_date | subject: Javier Solana | relation: Express intent to meet or negotiate | date: 2008-06-06"}
 {"pair_id": 11060, "prediction": "type: fact_at_date | subject: Thailand | relation: Use conventional military force | date: 2011-02-24"}
-{"pair_id": 31043, "prediction": "type: next_after | subject: Kōichirq4q Genba | relation: Make statement | date: 2011-09-24"}
+{"pair_id": 31043, "prediction": "type: next_after | subject: Kōichirō Genba | relation: Make statement | date: 2011-09-24"}
 {"pair_id": 34695, "prediction": "type: fact_at_date | subject: African Union | relation: Engage in diplomatic cooperation | date: 2015-03-04"}
 {"pair_id": 15190, "prediction": "type: fact_at_date | subject: Vietnam | relation: Express intent to engage in diplomatic cooperation (such as policy support) | date: 2007-11-27"}
 {"pair_id": 18474, "prediction": "type: fact_at_date | subject: Oman | relation: Engage in diplomatic cooperation | date: 2008-03-19"}
@@ -3131,7 +3131,7 @@
 {"pair_id": 5051, "prediction": "type: next_after | subject: Javier Solana | relation: Express intent to meet or negotiate | date: 2006-09-02"}
 {"pair_id": 9315, "prediction": "type: next_after | subject: Majid Takht Ravanchi | relation: Make statement | date: 2014-07-01"}
 {"pair_id": 4987, "prediction": "type: fact_at_date | subject: Javier Solana | relation: Express intent to meet or negotiate | date: 2007-03-26"}
-{"pair_id": 31050, "prediction": "type: next_after | subject: Kōichirq4q Genba | relation: Make statement | date: 2011-01-06"}
+{"pair_id": 31050, "prediction": "type: next_after | subject: Kōichirō Genba | relation: Make statement | date: 2011-01-06"}
 {"pair_id": 4300, "prediction": "type: fact_at_date | subject: Haider Al-Abadi | relation: Make statement | date: 2014-12-02"}
 {"pair_id": 25792, "prediction": "type: next_after | subject: Yasuo Fukuda | relation: Make statement | date: 2008-06-24"}
 {"pair_id": 20893, "prediction": "type: next_after | subject: Mulatu Teshome | relation: Make statement | date: 2014-08-27"}
@@ -3244,7 +3244,7 @@
 {"pair_id": 34769, "prediction": "type: fact_at_date | subject: Muhammadu Buhari | relation: Praise or endorse | date: 2015-05-29"}
 {"pair_id": 3365, "prediction": "type: next_after | subject: Yoshihiko Noda | relation: Make statement | date: 2011-11-12"}
 {"pair_id": 11240, "prediction": "type: next_after | subject: Behrouz Kamalvandi | relation: Make statement | date: 2015-05-19"}
-{"pair_id": 32897, "prediction": "type: next_after | subject: Head of Government (Qatar) | relation: Consult | date: 2010-11-06"}
+{"pair_id": 32897, "prediction": "type: next_after | subject: Head of Government (Qatar) | relation: Engage in negotiation | date: 2010-11-06"}
 {"pair_id": 34547, "prediction": "type: fact_at_date | subject: Nuri al-Maliki | relation: Make optimistic comment | date: 2007-07-23"}
 {"pair_id": 13325, "prediction": "type: next_after | subject: Wen Jiabao | relation: Make statement | date: 2008-02-19"}
 {"pair_id": 4390, "prediction": "type: fact_at_date | subject: Wen Jiabao | relation: Make a visit | date: 2008-09-27"}
@@ -3325,7 +3325,7 @@
 {"pair_id": 34104, "prediction": "type: fact_at_date | subject: Abdel Fattah Al-Sisi | relation: Discuss by telephone | date: 2014-06-11"}
 {"pair_id": 10910, "prediction": "type: next_after | subject: Thailand | relation: Use conventional military force | date: 2008-10-26"}
 {"pair_id": 11051, "prediction": "type: next_after | subject: Thailand | relation: Use conventional military force | date: 2011-02-05"}
-{"pair_id": 27456, "prediction": "type: fact_at_date | subject: Straits Exchange Foundation | relation: Engage in negotiation | date: 2008-08-26"}
+{"pair_id": 27456, "prediction": "type: fact_at_date | subject: Straits Exchange Foundation | relation: Consult | date: 2008-08-26"}
 {"pair_id": 10979, "prediction": "type: fact_at_date | subject: Thailand | relation: Use conventional military force | date: 2011-02-04"}
 {"pair_id": 20283, "prediction": "type: next_after | subject: Vietnam | relation: Express intent to meet or negotiate | date: 2008-03-10"}
 {"pair_id": 24802, "prediction": "type: fact_at_date | subject: Anupong Paochinda | relation: Make a visit | date: 2007-10-30"}
@@ -3356,7 +3356,7 @@
 {"pair_id": 5052, "prediction": "type: next_after | subject: Javier Solana | relation: Express intent to meet or negotiate | date: 2006-09-03"}
 {"pair_id": 5030, "prediction": "type: next_after | subject: Javier Solana | relation: Express intent to meet or negotiate | date: 2008-06-17"}
 {"pair_id": 11025, "prediction": "type: fact_at_date | subject: Thailand | relation: Use conventional military force | date: 2011-03-22"}
-{"pair_id": 27429, "prediction": "type: fact_at_date | subject: Straits Exchange Foundation | relation: Engage in negotiation | date: 2011-03-10"}
+{"pair_id": 27429, "prediction": "type: fact_at_date | subject: Straits Exchange Foundation | relation: Consult | date: 2011-03-10"}
 {"pair_id": 10889, "prediction": "type: next_after | subject: Thailand | relation: Use conventional military force | date: 2011-02-15"}
 {"pair_id": 31033, "prediction": "type: fact_at_date | subject: Kōichirō Genba | relation: Make statement | date: 2010-08-26"}
 {"pair_id": 14228, "prediction": "type: next_after | subject: Mahmoud Ahmadinejad | relation: Make a visit | date: 2006-05-13"}
@@ -3530,7 +3530,7 @@
 {"pair_id": 20837, "prediction": "type: next_after | subject: Mulatu Teshome | relation: Make statement | date: 2014-07-11"}
 {"pair_id": 9330, "prediction": "type: previous_before | subject: Majid Takht Ravanchi | relation: Make statement | date: 2015-01-30"}
 {"pair_id": 18529, "prediction": "type: fact_at_date | subject: Oman | relation: Engage in diplomatic cooperation | date: 2014-12-02"}
-{"pair_id": 15009, "prediction": "type: fact_at_date | subject: Vietnam | relation: Engage in diplomatic cooperation | date: 2013-08-01"}
+{"pair_id": 15009, "prediction": "type: fact_at_date | subject: Vietnam | relation: Express intent to engage in diplomatic cooperation (such as policy support) | date: 2013-08-01"}
 {"pair_id": 11172, "prediction": "type: fact_at_date | subject: Behrouz Kamalvandi | relation: Make statement | date: 2014-01-24"}
 {"pair_id": 3416, "prediction": "type: fact_at_date | subject: Yoshihiko Noda | relation: Make statement | date: 2012-03-05"}
 {"pair_id": 30894, "prediction": "type: fact_at_date | subject: Citizen (Thailand) | relation: Express intent to meet or negotiate | date: 2009-10-08"}
@@ -3599,7 +3599,7 @@
 {"pair_id": 11102, "prediction": "type: fact_at_date | subject: Behrouz Kamalvandi | relation: Make statement | date: 2014-02-18"}
 {"pair_id": 15054, "prediction": "type: next_after | subject: Vietnam | relation: Engage in diplomatic cooperation | date: 2009-12-07"}
 {"pair_id": 9361, "prediction": "type: fact_at_date | subject: Majid Takht Ravanchi | relation: Make statement | date: 2015-07-10"}
-{"pair_id": 31037, "prediction": "type: previous_before | subject: Kōichirq4q Genba | relation: Make statement | date: 2011-01-05"}
+{"pair_id": 31037, "prediction": "type: previous_before | subject: Kōichirō Genba | relation: Make statement | date: 2011-01-05"}
 {"pair_id": 4445, "prediction": "type: fact_at_date | subject: Wen Jiabao | relation: Make a visit | date: 2008-05-17"}
 {"pair_id": 13320, "prediction": "type: previous_before | subject: Wen Jiabao | relation: Make statement | date: 2008-03-13"}
 {"pair_id": 3390, "prediction": "type: fact_at_date | subject: Yoshihiko Noda | relation: Make statement | date: 2010-11-02"}
