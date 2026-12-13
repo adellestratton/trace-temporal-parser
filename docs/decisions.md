@@ -319,3 +319,31 @@ characters T5 cannot read, new method (replaces "keep the parser unchanged" abov
 - All runs are redone with the new method so they stay comparable. New run names end in "_fold";
   the files of the earlier runs are kept for the record.
 - Subject matching in the pipeline (Step 7) stays as an extra safety net.
+
+Adelle; 12/13/2026: 
+picking the best epoch, and corrections
+- Picking the best epoch (replaces "Checkpoints are chosen on the original val.jsonl" in the 12/10 entry):
+  routes that train on paraphrases (plus_para, mixed) pick the epoch with the best AVERAGE exact match on
+  val.jsonl and val_para_clean.jsonl. The other routes pick on val.jsonl (original, heldout), or on
+  val_minus_regarding.jsonl (heldout_plus_para). This is what the training notebook already does, so no
+  run has to be redone. Both are validation files; the test files are still run only once, at the end.
+  For runs 1 and 2 the choice changes nothing on val.jsonl, which was 100% in every epoch.
+- To compare runs fairly, every run is also scored on val_para_clean.jsonl. Runs that do not pick on it
+  are scored afterwards with notebook section 10b, which loads the saved checkpoint (no retraining).
+- Correction to the 12/11 run 1 entry: the drop after epoch 1 (99.92% -> 98.89-98.99%) was NOT
+  overfitting. With the accent fix, run 1 scores 100% on validation in all 5 epochs; the drop came from
+  the accented names. Run 1 (_fold): 100.00% on val.jsonl. Run 2 (_fold): 100.00% on val.jsonl, 98.30%
+  on val_para_clean.jsonl (beam 4).
+- Correction to the 12/11 accent-fix entry: the files of the "qxq" runs were replaced by the _fold runs
+  in the repo; they remain in the Git history (run 1: commit cb9862e, run 2: commit 6ffbec0).
+- Paraphrased validation, run 2: 59 of 62 errors are a wrong relation between relations with close
+  meanings (mostly Engage in negotiation -> Consult). One prediction is not one of the 47 relations, so
+  the pipeline (Step 7) must check every predicted relation against the 47 labels.
+
+Adelle; 12/13/2026: 
+run 1 on paraphrased validation, and run 3
+- Run 1 (original, _fold), scored with section 10b from its saved checkpoint, no retraining:
+  4.69% exact on val_para_clean.jsonl (run 2: 98.30%). 82% of its outputs cannot be read: dates
+  written in words are copied instead of converted to ISO (0.00% on the 2,856 such questions).
+  Paraphrase training is what makes the parser handle reworded questions.
+- Run 3 (heldout, _fold): 100.00% on val_minus_regarding.jsonl in all 5 epochs.
