@@ -1,43 +1,43 @@
 {
   "gold": "data/processed/val.jsonl",
-  "pred": "results/preds/t5small_plus_para_lr0.0003_bs16_ep5_val_beam4.jsonl",
+  "pred": "results/preds/t5small_plus_para_lr0.0003_bs16_ep5_fold_val_beam4.jsonl",
   "overall": {
     "n": 3773,
-    "exact": 0.9941690962099126,
-    "type": 0.9981447124304267,
-    "subject": 0.9941690962099126,
-    "relation": 0.9981447124304267,
-    "date": 0.9981447124304267,
-    "invalid": 0.0018552875695733162
+    "exact": 1.0,
+    "type": 1.0,
+    "subject": 1.0,
+    "relation": 1.0,
+    "date": 1.0,
+    "invalid": 0.0
   },
   "breakdowns": {
     "query_type": {
       "fact_at_date": {
         "n": 2156,
-        "exact": 0.9958256029684601,
-        "type": 0.9981447124304267,
-        "subject": 0.9958256029684601,
-        "relation": 0.9981447124304267,
-        "date": 0.9981447124304267,
-        "invalid": 0.0018552875695733162
+        "exact": 1.0,
+        "type": 1.0,
+        "subject": 1.0,
+        "relation": 1.0,
+        "date": 1.0,
+        "invalid": 0.0
       },
       "next_after": {
         "n": 1078,
-        "exact": 0.9935064935064936,
-        "type": 0.9981447124304267,
-        "subject": 0.9935064935064936,
-        "relation": 0.9981447124304267,
-        "date": 0.9981447124304267,
-        "invalid": 0.0018552875695733162
+        "exact": 1.0,
+        "type": 1.0,
+        "subject": 1.0,
+        "relation": 1.0,
+        "date": 1.0,
+        "invalid": 0.0
       },
       "previous_before": {
         "n": 539,
-        "exact": 0.9888682745825603,
-        "type": 0.9981447124304267,
-        "subject": 0.9888682745825603,
-        "relation": 0.9981447124304267,
-        "date": 0.9981447124304267,
-        "invalid": 0.0018552875695733162
+        "exact": 1.0,
+        "type": 1.0,
+        "subject": 1.0,
+        "relation": 1.0,
+        "date": 1.0,
+        "invalid": 0.0
       }
     },
     "case_type": {
@@ -52,88 +52,88 @@
       },
       "Soft": {
         "n": 3591,
-        "exact": 0.9938735728209412,
-        "type": 0.9980506822612085,
-        "subject": 0.9938735728209412,
-        "relation": 0.9980506822612085,
-        "date": 0.9980506822612085,
-        "invalid": 0.0019493177387914784
+        "exact": 1.0,
+        "type": 1.0,
+        "subject": 1.0,
+        "relation": 1.0,
+        "date": 1.0,
+        "invalid": 0.0
       }
     },
     "metric": {
       "future_locality": {
         "n": 539,
-        "exact": 0.9981447124304267,
-        "type": 0.9981447124304267,
-        "subject": 0.9981447124304267,
-        "relation": 0.9981447124304267,
-        "date": 0.9981447124304267,
-        "invalid": 0.0018552875695733162
+        "exact": 1.0,
+        "type": 1.0,
+        "subject": 1.0,
+        "relation": 1.0,
+        "date": 1.0,
+        "invalid": 0.0
       },
       "generality": {
         "n": 539,
-        "exact": 0.9888682745825603,
-        "type": 0.9981447124304267,
-        "subject": 0.9888682745825603,
-        "relation": 0.9981447124304267,
-        "date": 0.9981447124304267,
-        "invalid": 0.0018552875695733162
+        "exact": 1.0,
+        "type": 1.0,
+        "subject": 1.0,
+        "relation": 1.0,
+        "date": 1.0,
+        "invalid": 0.0
       },
       "history_locality": {
         "n": 539,
-        "exact": 0.9981447124304267,
-        "type": 0.9981447124304267,
-        "subject": 0.9981447124304267,
-        "relation": 0.9981447124304267,
-        "date": 0.9981447124304267,
-        "invalid": 0.0018552875695733162
+        "exact": 1.0,
+        "type": 1.0,
+        "subject": 1.0,
+        "relation": 1.0,
+        "date": 1.0,
+        "invalid": 0.0
       },
       "reliability": {
         "n": 539,
-        "exact": 0.9981447124304267,
-        "type": 0.9981447124304267,
-        "subject": 0.9981447124304267,
-        "relation": 0.9981447124304267,
-        "date": 0.9981447124304267,
-        "invalid": 0.0018552875695733162
+        "exact": 1.0,
+        "type": 1.0,
+        "subject": 1.0,
+        "relation": 1.0,
+        "date": 1.0,
+        "invalid": 0.0
       },
       "temporal_hop_backward": {
         "n": 539,
-        "exact": 0.9888682745825603,
-        "type": 0.9981447124304267,
-        "subject": 0.9888682745825603,
-        "relation": 0.9981447124304267,
-        "date": 0.9981447124304267,
-        "invalid": 0.0018552875695733162
+        "exact": 1.0,
+        "type": 1.0,
+        "subject": 1.0,
+        "relation": 1.0,
+        "date": 1.0,
+        "invalid": 0.0
       },
       "temporal_hop_forward": {
         "n": 539,
-        "exact": 0.9888682745825603,
-        "type": 0.9981447124304267,
-        "subject": 0.9888682745825603,
-        "relation": 0.9981447124304267,
-        "date": 0.9981447124304267,
-        "invalid": 0.0018552875695733162
+        "exact": 1.0,
+        "type": 1.0,
+        "subject": 1.0,
+        "relation": 1.0,
+        "date": 1.0,
+        "invalid": 0.0
       },
       "temporal_reasoning": {
         "n": 539,
-        "exact": 0.9981447124304267,
-        "type": 0.9981447124304267,
-        "subject": 0.9981447124304267,
-        "relation": 0.9981447124304267,
-        "date": 0.9981447124304267,
-        "invalid": 0.0018552875695733162
+        "exact": 1.0,
+        "type": 1.0,
+        "subject": 1.0,
+        "relation": 1.0,
+        "date": 1.0,
+        "invalid": 0.0
       }
     },
     "relation": {
       "Consult": {
         "n": 7,
-        "exact": 0.0,
-        "type": 0.0,
-        "subject": 0.0,
-        "relation": 0.0,
-        "date": 0.0,
-        "invalid": 1.0
+        "exact": 1.0,
+        "type": 1.0,
+        "subject": 1.0,
+        "relation": 1.0,
+        "date": 1.0,
+        "invalid": 0.0
       },
       "Cooperate_economically": {
         "n": 112,
@@ -245,9 +245,9 @@
       },
       "Make_statement": {
         "n": 1540,
-        "exact": 0.9902597402597403,
+        "exact": 1.0,
         "type": 1.0,
-        "subject": 0.9902597402597403,
+        "subject": 1.0,
         "relation": 1.0,
         "date": 1.0,
         "invalid": 0.0
@@ -291,9 +291,9 @@
     }
   },
   "error_types": {
-    "malformed": 7,
+    "malformed": 0,
     "wrong_type": 0,
-    "wrong_subject": 15,
+    "wrong_subject": 0,
     "wrong_relation": 0,
     "wrong_date": 0
   },
