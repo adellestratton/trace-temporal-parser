@@ -1,0 +1,36 @@
+{
+  "ROUTE": "heldout_plus_para",
+  "BRANCH": "main",
+  "COMMIT": "8478e36",
+  "MODEL_NAME": "google-t5/t5-small",
+  "USE_PREFIX": true,
+  "PREFIX": "parse temporal query: ",
+  "LEARNING_RATE": 0.0003,
+  "BATCH_SIZE": 16,
+  "EPOCHS": 5,
+  "WARMUP_FRACTION": 0.05,
+  "WEIGHT_DECAY": 0.01,
+  "SEED": 42,
+  "MAX_INPUT_LEN": 96,
+  "MAX_TARGET_LEN": 55,
+  "ADDED_TOKENS": [],
+  "CHAR_FIX": "fold",
+  "CHAR_MAP": {
+    "\u00c1": "A",
+    "\u00ed": "i",
+    "\u00ef": "i",
+    "\u00fa": "u",
+    "\u014d": "o",
+    "\u1e63": "s",
+    "\u1eb9": "e",
+    "\u1ecc": "O",
+    "\u1ecd": "o"
+  },
+  "train_file": "data/processed/paraphrase_clean/train_plus_para_minus_regarding.jsonl",
+  "selection_files": {
+    "val": "data/processed/heldout_wording/val_minus_regarding.jsonl",
+    "val_para": "data/processed/paraphrase_clean/val_para_clean.jsonl"
+  },
+  "torch": "2.14.1+cu130",
+  "transformers": "5.24.1"
+}
