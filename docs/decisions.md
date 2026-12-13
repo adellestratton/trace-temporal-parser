@@ -347,3 +347,6 @@ run 1 on paraphrased validation, and run 3
   written in words are copied instead of converted to ISO (0.00% on the 2,856 such questions).
   Paraphrase training is what makes the parser handle reworded questions.
 - Run 3 (heldout, _fold): 100.00% on val_minus_regarding.jsonl in all 5 epochs.
+
+Adelle; 12/13/2026: 
+run 3 on paraphrased validation (10b): 2.33% (run 1: 4.69%, run 2: 98.30%). Re-runs of runs 1 and 3 from scratch reproduced training loss and predictions exactly (seed 42).
